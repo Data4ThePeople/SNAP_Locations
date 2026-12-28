@@ -1,0 +1,26 @@
+{
+  "images/day-7.png": {
+    "id": "YHw2ih2ex3SRATjt",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/YHw2ih2ex3SRATjt_day-7.png?auto=format,compress"
+  },
+  "images/00-key-figures.png": {
+    "id": "bgBtCDXnG6F8vNbA",
+    "width": 1720,
+    "height": 422,
+    "url": "https://images.prismic.io/data4thepeople/bgBtCDXnG6F8vNbA_00-key-figures.png?auto=format,compress"
+  },
+  "images/01-worst-case-map.png": {
+    "id": "alJLzLwoO8kjCTGX",
+    "width": 1615,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/alJLzLwoO8kjCTGX_01-worst-case-map.png?auto=format,compress"
+  },
+  "images/02-worst-case-bands.png": {
+    "id": "sX8GL46x1eIJkmCn",
+    "width": 1547,
+    "height": 694,
+    "url": "https://images.prismic.io/data4thepeople/sX8GL46x1eIJkmCn_02-worst-case-bands.png?auto=format,compress"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "And far smaller places lost their grocery store",
+  "caption": "ZIP code population (2020 Census), by whether the ZIP code still had one in 2025. Box: the middle half. White line: the median. Thin lines: 10th to 90th percentile.",
+  "source": "USDA, SNAP retailer historical data; 2020 Decennial Census",
+  "source_ids": [],
+  "alt": "Box plot of population for the 2,340 ZIP codes that had a grocery store in 2006 and have none today, and the 14,357 that still have one. Where it was lost, the median is 1,984 and the middle half runs 972 to 3,883. Where it was kept, the median is 15,612 and the middle half runs 5,796 to 29,858.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

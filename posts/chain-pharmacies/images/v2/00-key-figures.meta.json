@@ -1,0 +1,11 @@
+{
+  "title": "Key figures",
+  "caption": "",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Three key figures: authorized drug chain stores fell 24.3% between 2021 and 2025. 5,054 drug chain authorizations ended from 2022 to 2025. 1,068 ZIP codes lost their last SNAP-authorized chain pharmacy since 2021.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

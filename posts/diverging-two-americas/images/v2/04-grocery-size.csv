@@ -1,0 +1,11 @@
+date,value,series
+2020,444,Lost grocery: p10
+2020,972,Lost grocery: p25
+2020,1984,Lost grocery: median
+2020,3883,Lost grocery: p75
+2020,7371,Lost grocery: p90
+2020,2342,Kept grocery: p10
+2020,5796,Kept grocery: p25
+2020,15612,Kept grocery: median
+2020,29858,Kept grocery: p75
+2020,44099,Kept grocery: p90

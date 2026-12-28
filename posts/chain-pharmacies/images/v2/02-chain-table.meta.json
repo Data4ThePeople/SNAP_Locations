@@ -1,0 +1,11 @@
+{
+  "title": "Peak and current count, chain by chain",
+  "caption": "SNAP-authorized stores. Duane Reade is counted with Walgreens, and Longs Drugs with CVS.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Table of peak and current SNAP authorizations for three pharmacy chains. Walgreens peaked at 9,388 in 2013 and has 7,453, down 20.6%. CVS peaked at 8,173 in 2020 and has 7,201, down 11.9%. Rite Aid peaked at 3,184 in 2010 and has 2, down 99.9%. Duane Reade is counted with Walgreens and Longs Drugs with CVS.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Chain pharmacies held flat, then fell off a cliff",
+  "caption": "SNAP-authorized chain pharmacies on December 31 of each year.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Line chart of SNAP-authorized chain pharmacies on December 31 of each year, 2006 to 2025. The line climbs from 11,878 to about 20,000 by 2013, stays level through 2021, then falls to 14,828 in 2025. A dashed line at 2021 is labeled collapse begins.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

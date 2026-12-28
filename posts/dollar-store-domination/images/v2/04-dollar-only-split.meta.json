@@ -1,0 +1,11 @@
+{
+  "title": "Most of these places never had an authorized grocery",
+  "caption": "The 3,664 ZIP codes that joined the list from 2008 to 2024.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Bar chart of the 3,664 ZIP codes that came to have a dollar store and no grocery store between 2008 and 2024. 2,181 never had an authorized grocery. 1,483 had one that left SNAP by 2024.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

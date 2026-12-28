@@ -1,0 +1,11 @@
+{
+  "title": "Grocery and pharmacy fell from half to under a third",
+  "caption": "Percent of SNAP-authorized stores in the 1,068 ZIP codes that lost their last chain pharmacy.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Two donut charts of SNAP-authorized stores by type in the same ZIP codes. In 2006, of 12,707 stores: convenience 45%, grocery 44%, chain pharmacy 7% and dollar 4%. In 2025, of 15,568 stores: convenience 56%, grocery 30%, dollar 14% and no chain pharmacies.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

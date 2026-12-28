@@ -1,0 +1,11 @@
+{
+  "title": "Key figures",
+  "caption": "",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Three key figures: grocery and chain pharmacy fell from 51% to 30% of the food stores in these ZIP codes between 2006 and 2025. 2,387 ZIP codes had a grocery store of any size in 2006 and have none today. The median population where the last grocery store left is 1,984, against 15,612 where it stayed.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

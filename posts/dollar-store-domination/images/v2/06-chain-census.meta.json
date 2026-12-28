@@ -1,0 +1,11 @@
+{
+  "title": "The SNAP counts match the companies’ own, almost exactly",
+  "caption": "SNAP authorizations on December 31, 2025, and company store counts from early 2025 to February 2026.",
+  "source": "USDA, SNAP retailer historical data; Dollar General and Dollar Tree investor releases; trade press for Family Dollar",
+  "source_ids": [],
+  "alt": "Table comparing SNAP authorizations at the end of 2025 with each company's reported store count. Dollar General: 20,997 authorized and 20,942 reported, a ratio of 1.00. Dollar Tree: 9,005 and 9,000, a ratio of 1.00. Family Dollar: 7,346 and 7,600, a ratio of 0.97.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Where the pharmacies were",
+  "caption": "Largest percent drops in authorized chain pharmacies, 2021 to 2025, with the number of stores in parentheses. States with at least 150 in 2021.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Bar chart of the largest state drops in SNAP-authorized chain pharmacies, 2021 to 2025, among states with at least 150 in 2021. Pennsylvania fell the most, 54.9%, from 1,041 stores to 470. Michigan fell 47.1%, Oregon 41.3%, California 37.2%, New York 36.9%, Washington 34.3%, Ohio 32.9% and West Virginia 32.5%.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

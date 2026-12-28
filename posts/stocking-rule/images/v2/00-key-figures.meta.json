@@ -1,0 +1,11 @@
+{
+  "title": "Key figures",
+  "caption": "",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Three key figures: 6.1 million people live in a ZIP code that would have no SNAP retailer at all if convenience stores drop out. $407 is what USDA estimates it costs a small store to comply in the first year. November 4, 2026 is the date by which every SNAP retailer has to meet the new standard.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

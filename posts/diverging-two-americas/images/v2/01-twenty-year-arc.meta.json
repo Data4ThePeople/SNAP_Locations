@@ -1,0 +1,11 @@
+{
+  "title": "Dollar and convenience grew. Grocery and pharmacy did not.",
+  "caption": "SNAP-authorized stores in the 1,068 ZIP codes that lost their last chain pharmacy from 2021 to 2025.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Line chart of SNAP-authorized stores by type in the 1,068 ZIP codes that lost their last chain pharmacy, 2006 to 2025. Convenience stores rise from 5,707 to 8,768. Grocery stores of every size fall from 5,567 to 4,662. Dollar stores climb from 497 to 2,138. Chain pharmacies peak at 1,291 in 2016 and fall to zero.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

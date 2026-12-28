@@ -1,0 +1,11 @@
+{
+  "title": "How each state got from 2008 to 2024",
+  "caption": "ZIP codes with a dollar store and no grocery store. Left the list: nearly always because a grocery store became authorized there. Grocery left SNAP: some of these ZIP codes had a dollar store all along, and most gained one too.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Table of the ten states that added the most ZIP codes with a dollar store and no grocery store, 2008 to 2024. Pennsylvania leads, 25 to 250. Illinois goes from 18 to 229 and is the only state where groceries leaving SNAP outnumber new dollar stores in places that never had a grocery. Texas goes from 90 to 297, mostly new dollar stores.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

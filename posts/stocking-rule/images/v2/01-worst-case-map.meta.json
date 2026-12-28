@@ -1,0 +1,11 @@
+{
+  "title": "The places that would be left with no SNAP retailer",
+  "caption": "One dot per ZIP code, lower 48 states. Not a forecast: this is the most that could be lost, if every convenience store gave up its SNAP authorization. Nationally, it is 3,169 ZIP codes.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Dot map of the lower 48 states, one dot per ZIP code. Gray dots mark the 20,571 ZIP codes that would still have a SNAP retailer if every convenience store gave up its authorization. Blue dots mark the 3,077 that would have none. They are spread across the interior, the Plains, the rural East and New England, while large cities stay gray.",
+  "width": "wide",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

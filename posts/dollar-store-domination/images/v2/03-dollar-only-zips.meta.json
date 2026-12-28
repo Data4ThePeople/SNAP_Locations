@@ -1,0 +1,11 @@
+{
+  "title": "More places now have a dollar store and no grocery store",
+  "caption": "ZIP codes with a SNAP-authorized dollar store and no authorized grocery store of any size.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Line chart of ZIP codes that have a SNAP-authorized dollar store and no grocery store, meaning no supermarket, super store, or large, medium or small grocery store. The line rises steadily from 682 ZIP codes in 2008 to 4,141 in 2024.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

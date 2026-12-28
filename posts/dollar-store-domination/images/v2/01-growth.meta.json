@@ -1,0 +1,11 @@
+{
+  "title": "Dollar stores passed every grocery format",
+  "caption": "SNAP-authorized stores on December 31 of each year.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Line chart of SNAP-authorized stores on December 31 of each year, 2006 to 2025. Dollar stores climb from 9,181 to 37,361 and pass every other line. Super stores and supermarkets stay near 20,000. Medium grocery stays near 11,000, and small grocery falls from about 14,000 to 8,000.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}
