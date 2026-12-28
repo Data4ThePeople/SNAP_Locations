@@ -4,6 +4,7 @@ subtitle: Between January 1 and November 5, 2026, almost 22,000 stores left SNAP
 slug: snap-stores-leaving-2026
 date: 2026-11-10
 time: 07:45:00-05:00
+updated: 2026-12-28
 section: Data 4 Thought
 hero: images/v2/snap-stores-leaving-2026-hero-1680x1080.png
 hero_alt: White cover. Text on the left reads: Data story. Small stores are leaving SNAP. Where independent convenience stores left. On the right, a map of the lower 48 states. Blue dots mark independent convenience stores that left SNAP between January 1 and November 5, 2026. Gray dots mark stores still in SNAP. The blue dots are thickest in large metro areas, including New York, Houston, Los Angeles, Chicago and South Florida.
@@ -18,6 +19,12 @@ dividers: false
 ---
 
 # 8.8% of authorized SNAP stores have left the program in 2026
+
+::: blurb Correction, December 28, 2026
+An earlier version of this post said that from 2019 through 2025, between 7.7% and 11.5% of independent convenience stores left SNAP each year. The low end was 7.5%, in 2020, not 7.7%. The chart was correct, and the 2026 share is still 18.2%. We also redrew the charts in our new design. No other numbers changed.
+:::
+
+::: spacer 20px
 
 On August 28, we [asked what would happen](https://www.data4thepeople.com/p/stocking-rule) to SNAP stores when the new stocking rule took effect. Maybe nothing. Maybe SNAP-authorized retail would be cut by a third. We said we would track USDA's retailer list after the rule landed and report what changed.
 
