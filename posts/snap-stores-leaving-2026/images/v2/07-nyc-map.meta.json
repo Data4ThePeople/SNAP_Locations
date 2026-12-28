@@ -1,0 +1,11 @@
+{
+  "title": "New York City small stores that left SNAP, 2026",
+  "caption": "Convenience stores and small groceries that left between January 1 and November 5, 2026.",
+  "source": "USDA, SNAP retailer historical data and live retailer list; Census Bureau county boundaries",
+  "source_ids": [],
+  "alt": "Dot map of New York City's five boroughs. Blue dots mark the 1,368 convenience stores and small groceries that left SNAP between January 1 and November 5, 2026. Gray dots mark the 7,510 stores still in SNAP. The blue dots are thickest in the Bronx, northern Manhattan and central Brooklyn.",
+  "width": "wide",
+  "data_through": "2026-11-05",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Where the extra exits came from, by store type",
+  "caption": "Each blue bar is a store type's 2026 exits minus its own 2019 to 2025 average.",
+  "source": "USDA, SNAP retailer historical data and live retailer list",
+  "source_ids": [],
+  "alt": "Waterfall chart from the 2019 to 2025 average of 11,682 exits to 21,923 in 2026. Blue bars show what each store type added: independent convenience stores 4,714, other convenience stores 2,827, grocery stores of any size 2,150 and all other stores 550.",
+  "width": "column",
+  "data_through": "2026-11-05",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

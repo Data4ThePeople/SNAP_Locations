@@ -1,0 +1,11 @@
+{
+  "title": "People on SNAP each month, 2020 to July 2026",
+  "caption": "Millions of people, monthly.",
+  "source": "USDA, SNAP Data Tables, data as of October 9, 2026",
+  "source_ids": [],
+  "alt": "Line chart of people on SNAP each month from January 2020 to July 2026. It rose from 37.1 million to above 40 million in spring 2020, stayed between about 41 and 43 million through most of 2025, and then fell to 36.1 million in July 2026.",
+  "width": "column",
+  "data_through": "2026-07",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

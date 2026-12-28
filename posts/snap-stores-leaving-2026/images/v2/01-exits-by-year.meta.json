@@ -1,0 +1,11 @@
+{
+  "title": "SNAP stores that left by November 5, by year",
+  "caption": "Stores that left SNAP between January 1 and November 5 of each year.",
+  "source": "USDA, SNAP retailer historical data and live retailer list",
+  "source_ids": [],
+  "alt": "Bar chart of the stores that left SNAP between January 1 and November 5 of each year. It was 15,224 in 2019, between 8,872 and 11,215 from 2020 to 2024, 14,493 in 2025 and 21,923 in 2026, the highest of the eight years. The 2026 bar is blue and the earlier years are gray.",
+  "width": "column",
+  "data_through": "2026-11-05",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

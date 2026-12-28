@@ -1,0 +1,11 @@
+{
+  "title": "SNAP stores that left for every new store, by year",
+  "caption": "Stores that left divided by new stores, January 1 to November 5 of each year.",
+  "source": "USDA, SNAP retailer historical data and live retailer list",
+  "source_ids": [],
+  "alt": "Bar chart of the number of stores that left SNAP for every new store, January 1 to November 5 of each year. It was 1.25 in 2019, between 0.64 and 0.80 from 2020 to 2024, 1.42 in 2025 and 2.50 in 2026. The 2026 bar is blue and the earlier years are gray.",
+  "width": "column",
+  "data_through": "2026-11-05",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

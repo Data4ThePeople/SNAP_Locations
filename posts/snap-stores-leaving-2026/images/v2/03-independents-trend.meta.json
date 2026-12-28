@@ -1,0 +1,11 @@
+{
+  "title": "Share of convenience stores that left SNAP",
+  "caption": "Percent of stores authorized on December 31 of the year before that left by November 5.",
+  "source": "USDA, SNAP retailer historical data and live retailer list",
+  "source_ids": [],
+  "alt": "Line chart of the share of convenience stores that left SNAP by November 5 of each year, 2019 to 2026. Independent stores ranged from 7.5% to 11.5% through 2025, then rose to 18.2% in 2026. Chain stores ranged from 1.0% to 3.2%, then reached 3.9% in 2026.",
+  "width": "column",
+  "data_through": "2026-11-05",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

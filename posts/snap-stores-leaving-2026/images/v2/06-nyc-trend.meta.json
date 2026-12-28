@@ -1,0 +1,11 @@
+{
+  "title": "Small stores leaving SNAP: New York City and the US",
+  "caption": "Percent of convenience stores and small groceries authorized on December 31 of the year before that left by November 5.",
+  "source": "USDA, SNAP retailer historical data and live retailer list",
+  "source_ids": [],
+  "alt": "Line chart of the share of convenience stores and small groceries that left SNAP by November 5 of each year, 2019 to 2026. New York City ranged from 11.5% to 17.3% through 2025, then rose to 29.6% in 2026. The rest of the US ranged from 5.1% to 8.4%, then rose to 12.7%.",
+  "width": "column",
+  "data_through": "2026-11-05",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Places with the most small stores leaving SNAP, 2026",
+  "caption": "Convenience stores and small groceries that left between January 1 and November 5, 2026.",
+  "source": "USDA, SNAP retailer historical data and live retailer list",
+  "source_ids": [],
+  "alt": "Bar chart of the ten places where the most convenience stores and small groceries left SNAP in 2026. New York City, in blue, had 1,368. Harris County, Texas had 518, Los Angeles 497, Cook County, Illinois 250, Philadelphia 249, Wayne County, Michigan 177, Dallas 163, Tarrant County, Texas 126, Miami-Dade 115 and Bexar County, Texas 102.",
+  "width": "column",
+  "data_through": "2026-11-05",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

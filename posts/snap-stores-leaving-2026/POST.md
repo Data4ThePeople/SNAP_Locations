@@ -5,8 +5,8 @@ slug: snap-stores-leaving-2026
 date: 2026-11-10
 time: 07:45:00-05:00
 section: Data 4 Thought
-hero: images/snap-stores-leaving-2026-hero-1680x1080.png
-hero_alt: Dark map of the lower 48 states. Faint gray dots mark every store still authorized to accept SNAP. Orange dots mark the 9,290 independent convenience stores that left SNAP between January 1 and November 5, 2026. The orange clusters are thickest in large metro areas, including New York, Houston, Los Angeles, Chicago and South Florida. Text on the left reads: SNAP stores, 2026, left SNAP 9,290, Independent convenience stores, January 1 to November 5.
+hero: images/v2/snap-stores-leaving-2026-hero-1680x1080.png
+hero_alt: White cover. Text on the left reads: Data story. Small stores are leaving SNAP. Where independent convenience stores left. On the right, a map of the lower 48 states. Blue dots mark independent convenience stores that left SNAP between January 1 and November 5, 2026. Gray dots mark stores still in SNAP. The blue dots are thickest in large metro areas, including New York, Houston, Los Angeles, Chicago and South Florida.
 meta_title: SNAP Stores Leaving in 2026: 8.8% Left the Program
 description: Almost 22,000 stores left SNAP from January 1 to November 5, 2026, 88% more than usual, before the stocking rule took effect. See where.
 keywords: SNAP stores leaving 2026, SNAP retailer stocking rule 2026, stores no longer accepting SNAP EBT, convenience stores dropping SNAP, New York bodegas SNAP, SNAP enrollment drop 2026, SNAP enrollment by state, counties with no SNAP retailer
@@ -46,27 +46,35 @@ A store **left SNAP** if it was authorized on December 31 of the year before and
 
 In 2026, 21,923 stores left SNAP by November 5. That is 8.8% of the stores authorized at the start of the year. In 2020 through 2024, between 8,872 and 11,215 stores left over the same months. The number started climbing in 2025, to 14,493.
 
-![SNAP stores that left between January 1 and November 5, by year](images/01-exits-by-year.png)
+#### SNAP stores that left by November 5, by year
+
+![Bar chart of the stores that left SNAP between January 1 and November 5 of each year. It was 15,224 in 2019, between 8,872 and 11,215 from 2020 to 2024, 14,493 in 2025 and 21,923 in 2026, the highest of the eight years. The 2026 bar is blue and the earlier years are gray.](images/v2/01-exits-by-year.png)
 *Source: USDA Food and Nutrition Administration, SNAP retailer historical data and live retailer list.*
 
 The 2019 to 2025 average is 11,682 exits. The next chart shows where the 2026 rise above that average came from, by type of store. Independent convenience stores added the most, 4,714 exits above their own average. Chain and other convenience stores added 2,827, and grocery stores added 2,150. Every other type of store combined added 550.
 
-![Where the extra exits came from, by store type](images/02-extra-exits-by-type.png)
+#### Where the extra exits came from, by store type
+
+![Waterfall chart from the 2019 to 2025 average of 11,682 exits to 21,923 in 2026. Blue bars show what each store type added: independent convenience stores 4,714, other convenience stores 2,827, grocery stores of any size 2,150 and all other stores 550.](images/v2/02-extra-exits-by-type.png)
 *Each bar is a store type's 2026 exits minus its own 2019 to 2025 average. Source: USDA.*
 
 ## Independent convenience stores
 
 ::: spacer 5px
 
-An independent store here is one whose name appears on four or fewer SNAP stores. In 2026, 9,290 independent convenience stores left SNAP. That is a staggering 18.2% of those authorized on December 31, 2025. In 2019 through 2025, that share ranged from 7.7% to 11.5%. Chain convenience stores rose too, but from a much lower level: 3.9% in 2026, against 1.0% to 3.2% before. The chart below shows both. 
+An independent store here is one whose name appears on four or fewer SNAP stores. In 2026, 9,290 independent convenience stores left SNAP. That is a staggering 18.2% of those authorized on December 31, 2025. In 2019 through 2025, that share ranged from 7.5% to 11.5%. Chain convenience stores rose too, but from a much lower level: 3.9% in 2026, against 1.0% to 3.2% before. The chart below shows both. 
 
-![Share of convenience stores that left SNAP, independent and chain](images/03-independents-trend.png)
-*Stores whose owner could not be identified are not shown. Source: USDA.*
+#### Share of convenience stores that left SNAP
+
+![Line chart of the share of convenience stores that left SNAP by November 5 of each year, 2019 to 2026. Independent stores ranged from 7.5% to 11.5% through 2025, then rose to 18.2% in 2026. Chain stores ranged from 1.0% to 3.2%, then reached 3.9% in 2026.](images/v2/03-independents-trend.png)
+*Stores whose owner could not be identified are not shown. 2026 uses USDA's live retailer list. Source: USDA.*
 
 The map shows where those 9,290 stores were. They are spread across the country, and many are in large metro areas. Outside metro areas, convenience and dollar stores had become a bigger share of where people shop for food, as we showed in [Super Stores for Some, Dollar and Convenience for the Rest](https://www.data4thepeople.com/p/super-stores).
 
-![Map of independent convenience stores that left SNAP in 2026](images/04-independents-map.png)
-*Source: USDA.*
+#### Independent convenience stores that left SNAP, 2026
+
+![Dot map of the lower 48 states. Blue dots mark independent convenience stores that left SNAP between January 1 and November 5, 2026, 9,290 nationally. Gray dots mark stores still in SNAP. The blue dots are spread across the country and thickest in large metro areas, including New York, Houston, Los Angeles, Chicago, Detroit and South Florida.](images/v2/04-independents-map.png)
+*The count is national; the map shows the lower 48 states (9,209 of 9,290 stores). Source: USDA.*
 
 ## New York City
 
@@ -74,17 +82,23 @@ The map shows where those 9,290 stores were. They are spread across the country,
 
 No place lost more convenience stores and small groceries from SNAP than New York City, where many of them are the corner stores known as bodegas. The chart below ranks the places with the most exits of those two store types. New York City had 1,368. Harris County, Texas, was next, with 518.
 
-![Places with the most convenience stores and small groceries leaving SNAP, 2026](images/05-places.png)
+#### Places with the most small stores leaving SNAP, 2026
+
+![Bar chart of the ten places where the most convenience stores and small groceries left SNAP in 2026. New York City, in blue, had 1,368. Harris County, Texas had 518, Los Angeles 497, Cook County, Illinois 250, Philadelphia 249, Wayne County, Michigan 177, Dallas 163, Tarrant County, Texas 126, Miami-Dade 115 and Bexar County, Texas 102.](images/v2/05-places.png)
 *New York City's five boroughs are counted as one place, which favors it against single counties. Source: USDA.*
 
 New York City holds 3.7% of the country's SNAP convenience stores and small groceries. It accounts for 8.2% of the ones that left in 2026, and 14.2% of all small groceries that left. As the next chart shows, 29.6% of the city's SNAP convenience stores and small groceries left by November 5. Between 2019 and 2025, that share ranged from 11.5% to 17.3%. In the rest of the country it was 12.7% in 2026.
 
-![Share of convenience stores and small groceries that left SNAP, New York City and the rest of the US](images/06-nyc-trend.png)
-*Source: USDA.*
+#### Small stores leaving SNAP: New York City and the US
+
+![Line chart of the share of convenience stores and small groceries that left SNAP by November 5 of each year, 2019 to 2026. New York City ranged from 11.5% to 17.3% through 2025, then rose to 29.6% in 2026. The rest of the US ranged from 5.1% to 8.4%, then rose to 12.7%.](images/v2/06-nyc-trend.png)
+*2026 uses USDA's live retailer list. Source: USDA.*
 
 The map shows the 1,368 stores across the five boroughs. Many are in the Bronx, northern Manhattan and central Brooklyn.
 
-![Map of New York City convenience stores and small groceries that left SNAP in 2026](images/07-nyc-map.png)
+#### New York City small stores that left SNAP, 2026
+
+![Dot map of New York City's five boroughs. Blue dots mark the 1,368 convenience stores and small groceries that left SNAP between January 1 and November 5, 2026. Gray dots mark the 7,510 stores still in SNAP. The blue dots are thickest in the Bronx, northern Manhattan and central Brooklyn.](images/v2/07-nyc-map.png)
 *Source: USDA; Census Bureau county boundaries.*
 
 ## Places left with one store, or none
@@ -107,7 +121,9 @@ Across the country, 22 counties now have no SNAP store, up from 21 on December 3
 
 Exits are only half of the picture. New stores join SNAP every year, and in a normal year they more than make up for the ones that leave. The chart below divides the stores that left by the new stores that joined over the same months. In 2020 through 2024, between 0.64 and 0.80 stores left for every new one. In 2025, it was 1.42. In 2026, it was 2.50.
 
-![SNAP stores that left for every new store, by year](images/08-exits-per-new-store.png)
+#### SNAP stores that left for every new store, by year
+
+![Bar chart of the number of stores that left SNAP for every new store, January 1 to November 5 of each year. It was 1.25 in 2019, between 0.64 and 0.80 from 2020 to 2024, 1.42 in 2025 and 2.50 in 2026. The 2026 bar is blue and the earlier years are gray.](images/v2/08-exits-per-new-store.png)
 *New stores at the address of a store that left are not counted, because that exit is not counted either. Source: USDA.*
 
 The 2026 ratio rose on both sides. Exits went up, and new stores went down, from about 14,000 a year in 2020 through 2024 to 8,778 in 2026.
@@ -125,13 +141,17 @@ The data shows which stores left and where. It cannot show why. Several things c
 
 The chart below shows the number of people on SNAP each month since January 2020.
 
-![People on SNAP each month, January 2020 to July 2026](images/10-enrollment.png)
-*Source: USDA, SNAP Data Tables, data as of October 9, 2026. Pandemic school-meal benefits (P-EBT) are not counted.*
+#### People on SNAP each month, 2020 to July 2026
+
+![Line chart of people on SNAP each month from January 2020 to July 2026. It rose from 37.1 million to above 40 million in spring 2020, stayed between about 41 and 43 million through most of 2025, and then fell to 36.1 million in July 2026.](images/v2/10-enrollment.png)
+*Millions of people. Source: USDA, SNAP Data Tables, data as of October 9, 2026. Pandemic school-meal benefits (P-EBT) are not counted.*
 
 The next chart shows the change in enrollment from July 2025 to July 2026, by which party controls state government.
 
-![Change in people on SNAP, July 2025 to July 2026](images/11-enrollment-change.png)
-*Source: USDA, SNAP Data Tables, data as of October 9, 2026; New York State Office of Temporary and Disability Assistance for New York City; Ballotpedia for party control.*
+#### Change in people on SNAP, July 2025 to July 2026
+
+![Bar chart of the change in people on SNAP from July 2025 to July 2026. States where Republicans control the governor's office and legislature fell 16.1%, or 2.5 million people. Divided states fell 14.9%, or 1.2 million. States where Democrats control all three fell 10.1%, or 1.6 million, not counting New York City, which fell 8.7%, or 155,000. The United States fell 13.2%, or 5.5 million.](images/v2/11-enrollment-change.png)
+<em>A trifecta means one party controls the governor's office and both chambers of the legislature. The number of states is in parentheses. *Not counting New York City. Source: USDA, SNAP Data Tables, data as of October 9, 2026; New York State Office of Temporary and Disability Assistance for New York City; Ballotpedia for party control.</em>
 
 We cannot know which of these changes matter most. Ideally, we would make one change to a complex system at a time, and then wait to gauge its impact and see if it has any unintended consequences. Instead, we ended up throwing many changes at SNAP all at once, and now we are left to sort through the wreckage without being able to pinpoint what caused it.
 

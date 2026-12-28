@@ -1,0 +1,11 @@
+{
+  "title": "Change in people on SNAP, July 2025 to July 2026",
+  "caption": "By party control of state government in 2026, with the number of states in parentheses. *Not counting New York City.",
+  "source": "USDA, SNAP Data Tables, data as of October 9, 2026; New York State Office of Temporary and Disability Assistance for New York City; Ballotpedia for party control",
+  "source_ids": [],
+  "alt": "Bar chart of the change in people on SNAP from July 2025 to July 2026. States where Republicans control the governor's office and legislature fell 16.1%, or 2.5 million people. Divided states fell 14.9%, or 1.2 million. States where Democrats control all three fell 10.1%, or 1.6 million, not counting New York City, which fell 8.7%, or 155,000. The United States fell 13.2%, or 5.5 million.",
+  "width": "column",
+  "data_through": "2026-07",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}
