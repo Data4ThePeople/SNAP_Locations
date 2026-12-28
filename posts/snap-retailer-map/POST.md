@@ -26,17 +26,7 @@ The map now ends on USDA's live list of SNAP stores from December 17, 2026. We a
 
 ::: spacer 20px
 
-::: html-full 1200px
-<iframe                                                                                                                                                                    
-    src="https://data4thepeople.github.io/SNAP_Locations/dist/snap-map-v2.html"                                                                                                 
-    title="SNAP Retailers, 2006–2026"                                                                                                                                        
-    width="100%"                                                                                                                                                             
-    height="1200"                                                                                                                                                            
-    style="width:100%;height:1200px;border:0;display:block"                                                                                                                  
-    loading="lazy"                                                                                                                                                           
-    allow="fullscreen"                                                                                                                                                       
-    allowfullscreen></iframe>
-:::
+<iframe src="https://data4thepeople.github.io/SNAP_Locations/dist/snap-map-v2.html" title="SNAP Retailers, 2006–2026" width="100%" height="1200" style="width:100%;height:1200px;border:0;display:block" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
 
 ::: divider
 
