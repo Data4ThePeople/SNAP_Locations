@@ -28,5 +28,40 @@
     "width": 1405,
     "height": 564,
     "url": "https://images.prismic.io/data4thepeople/CGgwwdPJl_xYm7Tr_03-survival-by-owner.png?auto=format,compress"
+  },
+  "images/v2/00-key-figures.png": {
+    "id": "3hzKckgmmHmxjsfC",
+    "width": 1600,
+    "height": 600,
+    "url": "https://images.prismic.io/data4thepeople/3hzKckgmmHmxjsfC_00-key-figures.png?auto=format,compress",
+    "stamp": "81939:1798482241"
+  },
+  "images/v2/01-growth-by-owner.png": {
+    "id": "xNaGcE7yBHnq6eGJ",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/xNaGcE7yBHnq6eGJ_01-growth-by-owner.png?auto=format,compress",
+    "stamp": "109647:1798482241"
+  },
+  "images/v2/02-fuel-margin.png": {
+    "id": "l0Xt8kh9abzpPi97",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/l0Xt8kh9abzpPi97_02-fuel-margin.png?auto=format,compress",
+    "stamp": "64436:1798482241"
+  },
+  "images/v2/03-survival-by-owner.png": {
+    "id": "kQGns3mNi9TqlHyT",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/kQGns3mNi9TqlHyT_03-survival-by-owner.png?auto=format,compress",
+    "stamp": "50863:1798482241"
+  },
+  "images/v2/convenience-stores-hero-1680x1080.png": {
+    "id": "qxoSUljs5oBrgtIg",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/qxoSUljs5oBrgtIg_convenience-stores-hero-1680x1080.png?auto=format,compress",
+    "stamp": "380814:1798482241"
   }
 }

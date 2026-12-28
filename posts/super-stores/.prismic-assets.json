@@ -28,5 +28,40 @@
     "width": 1603,
     "height": 941,
     "url": "https://images.prismic.io/data4thepeople/wbkiQHQ_yV-QSLIX_03-rucc-gradient.png?auto=format,compress"
+  },
+  "images/v2/00-key-figures.png": {
+    "id": "db1UwFqcQBCsoSI7",
+    "width": 1600,
+    "height": 600,
+    "url": "https://images.prismic.io/data4thepeople/db1UwFqcQBCsoSI7_00-key-figures.png?auto=format,compress",
+    "stamp": "70372:1798482262"
+  },
+  "images/v2/01-metro-vs-nonmetro.png": {
+    "id": "a_eIi0Crs2kkC_Ac",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/a_eIi0Crs2kkC_Ac_01-metro-vs-nonmetro.png?auto=format,compress",
+    "stamp": "110803:1798482262"
+  },
+  "images/v2/02-metro-1m-share.png": {
+    "id": "gItTyp9vEgXbwmVJ",
+    "width": 1600,
+    "height": 700,
+    "url": "https://images.prismic.io/data4thepeople/gItTyp9vEgXbwmVJ_02-metro-1m-share.png?auto=format,compress",
+    "stamp": "24912:1798482262"
+  },
+  "images/v2/03-rucc-gradient.png": {
+    "id": "RXrp1IZ08M0QAIsr",
+    "width": 1600,
+    "height": 1400,
+    "url": "https://images.prismic.io/data4thepeople/RXrp1IZ08M0QAIsr_03-rucc-gradient.png?auto=format,compress",
+    "stamp": "141774:1798482262"
+  },
+  "images/v2/super-stores-hero-1680x1080.png": {
+    "id": "3rk4B1PMesj14uok",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/3rk4B1PMesj14uok_super-stores-hero-1680x1080.png?auto=format,compress",
+    "stamp": "418055:1798482263"
   }
 }
