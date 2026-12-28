@@ -1,0 +1,11 @@
+{
+  "title": "Every store authorized to accept SNAP",
+  "caption": "One dot per store, by owner, December 17, 2026.",
+  "source": "USDA, SNAP retailer historical data and live retailer list",
+  "source_ids": [],
+  "alt": "Dot map of the 234,187 stores authorized to accept SNAP on December 17, 2026. Chains are blue, independent stores orange and unknown owners gray. The dots are densest east of the Mississippi and along the coasts, and sparse across the interior West. Alaska, Hawaii and the territories are counted but not shown.",
+  "width": "full",
+  "data_through": "2026-12-17",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

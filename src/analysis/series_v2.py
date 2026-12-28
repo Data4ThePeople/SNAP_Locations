@@ -1,7 +1,7 @@
-"""Charts and covers for six posts of the August 2026 series, redrawn in the new site design.
+"""Charts and covers for the August 2026 series, redrawn in the new site design.
 
 stocking-rule, dollar-store-domination, chain-pharmacies, diverging-two-americas,
-super-stores and convenience-stores (December 28, 2026). Follows ~/.claude/d4tp-process/CHARTS.md, "Rebuilding an older chart":
+super-stores, convenience-stores and the snap-retailer-map page (December 28, 2026). Follows ~/.claude/d4tp-process/CHARTS.md, "Rebuilding an older chart":
 only the look changes. Numbers come from the saved, tied-out files
 reports/data/post1.json, post3.json, post4.json, post5.json, post6.json and post7.json. Map dots are read again from data/snap.duckdb with the
 same queries the old covers used, and the counts must match the published ones.
@@ -648,7 +648,47 @@ def convenience_stores(con):
             [(rest, DOTS, 1.0, 0.5), (blue, BLUE, 1.8, 0.85)])
 
 
-POSTS = {"stocking-rule": stocking_rule, "dollar-store-domination": dollar_store_domination,
+def snap_retailer_map(_con):
+    """Cover and still picture for the map page, from the map's own data (src/update_map.py)."""
+    p, d = Post("snap-retailer-map"), ROOT / "web" / "v2" / "data"
+    m = json.loads((d / "meta.json").read_text())
+    b, n = (d / "points.bin").read_bytes(), m["count"]
+    xy = np.frombuffer(b, np.float32, n * 2).reshape(-1, 2)
+    own = np.frombuffer(b, np.uint8, n, n * 9)
+    mask = np.frombuffer(b, np.uint32, n, n * 12)
+    on = ((mask >> (len(m["years"]) - 1)) & 1) == 1
+    must("stores on the last step", int(on.sum()), m["per_year_totals"][str(m["years"][-1])])
+    low = on & (xy[:, 0] > -125) & (xy[:, 0] < -66.5) & (xy[:, 1] > 24) & (xy[:, 1] < 49.5)
+    # One layer in a fixed random order, so neither owner type is drawn over the other.
+    at = np.random.default_rng(0).permutation(np.flatnonzero(low))
+    colors = np.array([BLUE, d4.SERIES[1], GRAY])[own[at]]
+    dots = np.array(usmap.albers(*xy[at].T.tolist()))
+    day = panel_date(m["live"]["date"])
+    where = (f"The dots are densest east of the Mississippi and along the coasts, and sparse across the "
+             f"interior West. Alaska, Hawaii and the territories are counted but not shown.")
+    p.cover(["Every store", "that accepted", "SNAP"], ["An interactive map,", "2006 to 2026"], [(dots, colors, 1.3, 0.85)])
+    print(f"  {on.sum():,} stores, {low.sum():,} in the lower 48, {day}")
+    fig = plt.figure(figsize=(1600 / d4.DPI, 1100 / d4.DPI), dpi=d4.DPI)
+    us_map(fig.add_axes([0.01, 0.01, 0.98, 0.9]), [(dots, colors, 1.6, 0.85)])
+    ts = [fig.text(x, 0.95, w, fontsize=d4.TICK_PT, color=c, va="center", **BOLD) for x, w, c in (
+        (0.33, "Chain", d4.SERIES_TEXT[0]), (0.43, "Independent", d4.SERIES_TEXT[1]), (0.615, "Unknown", d4.TEXT_MUTED))]
+    assert ts
+    rows = [(f"{y}-12-31" if y != m["years"][-1] else m["live"]["date"],
+             int((((mask >> i) & 1 == 1) & (own == k)).sum()), name)
+            for k, name in enumerate(("Chain", "Independent", "Unknown")) for i, y in enumerate(m["years"])]
+    p.out(fig, "01-map", rows, source=USDA + " and live retailer list", through=m["live"]["date"], width="full",
+          title="Every store authorized to accept SNAP", caption=f"One dot per store, by owner, {day}.",
+          alt=f"Dot map of the {on.sum():,} stores authorized to accept SNAP on {day}. Chains are blue, independent "
+              f"stores orange and unknown owners gray. " + where)
+
+
+def panel_date(iso):
+    from datetime import date
+    t = date.fromisoformat(iso)
+    return f"{t:%B} {t.day}, {t.year}"
+
+
+POSTS = {"snap-retailer-map": snap_retailer_map, "stocking-rule": stocking_rule, "dollar-store-domination": dollar_store_domination,
          "chain-pharmacies": chain_pharmacies, "diverging-two-americas": diverging_two_americas,
          "super-stores": super_stores, "convenience-stores": convenience_stores}
 

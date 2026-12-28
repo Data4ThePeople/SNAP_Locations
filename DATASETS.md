@@ -2,7 +2,8 @@
 
 The map and the 2026 exit count use two USDA products, joined on Record_ID. The
 historical file covers every Dec 31 from 2006 to 2025. The live feed adds one
-more date, November 5, 2026. Two curated files in `data/` add brand and
+more date: November 5, 2026 in post 8, December 17, 2026 on the map
+(`dist/snap-map-v2.html`). Two curated files in `data/` add brand and
 ownership, and a Census boundary file draws the static map.
 
 ## SNAP Retailer Locator Historical Data, 2005-2025 (USDA Food and Nutrition Administration)
@@ -44,7 +45,7 @@ in after the fact. We pin the 2005-2025 file.
 
 **Units and rounding.** Dates to the day. Coordinates in decimal degrees.
 
-**Known quirks.** 40 stores are geocoded outside the US (37 Guam stores placed
+**Known quirks.** 40 stores are geocoded outside the US (38 Guam stores placed
 in Israel, the Philippines, Mexico and Europe, a California Big Lots in
 Caracas, and a "China, Texas" Dollar General in Tibet) and 6 fall in the wrong
 state. ZIP codes are stored as numbers, so leading zeros are dropped: 48,413
@@ -80,25 +81,33 @@ public, no key. `src/fetch_live.py` pages through it and saves
 `data/raw/live/snap-live-<refresh date>.csv.gz`, which is tracked in git.
 
 **Version and vintage.** USDA overwrites the feed in place and keeps no archive,
-so the saved file is the only copy of that day's list. The snapshot in use was
-refreshed November 5, 2026 at 21:00 UTC, one day after the stocking standards
-compliance date: 248,175 rows. The fetch is refused if the refresh time changes
+so the saved file is the only copy of that day's list. Two are saved. Post 8
+uses the one refreshed November 5, 2026 at 21:00 UTC, one day after the stocking
+standards compliance date: 248,175 rows. The map uses the one refreshed
+December 17, 2026 at 19:06 UTC: 246,590 rows. `src/update_map.py` pulls the
+newest list and builds the map on its own database copy
+(`data/snap-map.duckdb`), so post 8's numbers stay on November 5. The fetch is refused if the refresh time changes
 while paging, if the row count differs from the feed's own count, or if any
 Record_ID repeats.
 
-**Coverage.** Same geography as the historical file. Of 248,175 rows:
+**Coverage.** Same geography as the historical file. Of the 246,590
+rows on December 17: 221,223 have a Record_ID in the historical file (9 of them
+cannot be mapped); 8,710 are Restaurant Meals Program sites; 3,684 are
+farmers-market entities with no historical Record_ID; 12,973 are other stores.
+Of the 248,175 rows on November 5:
 224,032 have a Record_ID in the historical file; 8,565 are Restaurant Meals
 Program sites; 3,709 are farmers-market entities with no historical Record_ID;
 11,869 are other stores new to SNAP since December 31, 2025, or otherwise
 absent from the historical file. The map leaves out the Restaurant Meals sites
-and those 3,709 market entities, because the historical file has never carried
+and those market entities, because the historical file has never carried
 them and adding them for one date would look like growth.
 
-**Changes over time.** One snapshot so far.
+**Changes over time.** The map layer went from 235,892 stores on November 5 to
+234,187 on December 17.
 
 **Suppressed, censored or masked values.** None.
 
-**Missing data.** No row in the November 5 snapshot lacks coordinates.
+**Missing data.** No live-only row in either snapshot lacks coordinates.
 
 **Revisions.** The whole list is replaced at each refresh.
 
@@ -127,21 +136,26 @@ Food and Nutrition Administration.
 
 ## How the two sources are combined
 
-**Map snapshot for November 5, 2026.** This is also the "still in SNAP" layer
-under the static map of exits. A store with a historical Record_ID keeps
+**Live-list step.** The map's last step is December 17, 2026. Post 8's "still in
+SNAP" layer, under its static map of exits, is November 5, 2026. Both are built
+the same way. A store with a historical Record_ID keeps
 that file's format, ownership, brand and coordinates. A live-only store gets its
 format from its live type: Convenience Store, Supermarket and Super Store map
 directly; Other maps to Combination Grocery/Other; Grocery Store becomes
 "Grocery (size not given)"; Specialty Store becomes "Specialty (type not
 given)". The map note calls these stores "not in the historical file" rather
-than "new", because 2,273 of them carry IDs lower than the file's highest. As
+than "new", because some carry IDs lower than the file's
+highest (2,273 on November 5, 2,226 on December 17). As
 in the historical file, a store whose name matches a dollar chain
 becomes Dollar Store whatever its type. Ownership and brand come
 from `data/brands.csv`, as for every other store. An unresolved name counts as
 independent if 4 or fewer stores carry it, counting historical and live-only
 stores together. Historical labels are never recomputed, so no published number
 moves. A live-only store is mappable if it has coordinates inside the US
-windows and is not outside its own state's envelope, the test `load.py` applies.
+windows and is not outside its own state's envelope, the test `load.py` applies. The
+envelope is the box holding the middle 99.8% of a state's stores by longitude and
+latitude. A store fails if it is more than 0.75 degrees outside its own state's
+box and inside another state's.
 
 **Stores that left SNAP in 2026.** A store left if it was authorized and
 mappable on December 31, 2025 and its Record_ID is nowhere in the November 5

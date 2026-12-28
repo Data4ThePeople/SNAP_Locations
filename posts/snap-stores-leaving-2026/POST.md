@@ -37,7 +37,7 @@ The rule took effect on November 4. Here is what it requires:
 
 USDA estimated that about 5,000 stores could be denied under the new standard, and that about 500 of them would not come back.
 
-But it turns out that while we were bracing ourselves for the fallout from the stocking rule, stores were already leaving SNAP faster than usual in 2026. So we checked USDA's list again. You can see every SNAP store, updated through November 5, on our free [interactive map](https://www.data4thepeople.com/p/snap-retailer-map).
+But it turns out that while we were bracing ourselves for the fallout from the stocking rule, stores were already leaving SNAP faster than usual in 2026. So we checked USDA's list again. You can see every SNAP store, updated through December 17, on our free [interactive map](https://www.data4thepeople.com/p/snap-retailer-map).
 
 This post shows what has transpired throughout 2026. To be clear, there is no single answer for what has caused the unusually large drop in stores authorized to accept SNAP this year. Rather, it seems to be many drivers coming together at once, and they affect Americans who rely on food assistance. 
 

@@ -8,7 +8,11 @@ CENTRAL_ENV = Path.home() / ".claude" / "d4tp-process" / ".env"  # shared keys
 DATA = ROOT / "data"
 RAW = DATA / "raw"
 
-DB_PATH = DATA / "snap.duckdb"
+# Post 8 is built on the November 5, 2026 live list in snap.duckdb. The map moves
+# on to newer lists, so src/update_map.py points these at its own copies.
+DB_PATH = DATA / os.environ.get("SNAP_DB", "snap.duckdb")
+LIVE_SNAPSHOT = os.environ.get("SNAP_LIVE", "2026-11-05")
+MAP_DATA = ROOT / os.environ.get("SNAP_MAP_DATA", "web/data")
 CSV_PATH = RAW / "hist.csv"
 ZIP_PATH = RAW / "snap-retailer-locator-data2005-2025.zip"
 BRANDS_CSV = DATA / "brands.csv"
@@ -31,7 +35,7 @@ DATA_CUTOFF = date(2025, 12, 31)
 SENTINEL_AUTH_DATE = date(1930, 1, 1)
 
 # Boxes covering everywhere SNAP or NAP actually operates. A point outside all
-# of them is a geocoding failure, not a location: the file puts 37 Guam stores
+# of them is a geocoding failure, not a location: the file puts 38 Guam stores
 # in Israel, the Philippines, Mexico and Europe, a Dollar General in "China, Texas"
 # in Tibet, and a Big Lots in Santa Margarita, California in Venezuela.
 IN_US_SQL = """(

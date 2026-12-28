@@ -10,9 +10,9 @@ import sys
 
 import numpy as np
 
-from config import ROOT, connect
+from config import MAP_DATA, connect
 
-OUT_DIR = ROOT / "web" / "data"
+OUT_DIR = MAP_DATA
 FAILURES = []
 
 
@@ -45,7 +45,7 @@ def main():
 
     lon, lat = position[0::2], position[1::2]
     # Every point must land somewhere SNAP or NAP operates. The source geocodes
-    # 37 Guam stores into Israel, the Philippines, Mexico and Europe, a "China, Texas" Dollar
+    # 38 Guam stores into Israel, the Philippines, Mexico and Europe, a "China, Texas" Dollar
     # General into Tibet, and a California Big Lots into Venezuela.
     boxes = [(-125.1, -66.8, 24.3, 49.5), (-179.9, -129.0, 51.0, 71.5),
              (-160.5, -154.6, 18.8, 22.4), (-68.0, -64.5, 17.6, 18.6),

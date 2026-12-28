@@ -16,7 +16,7 @@ from datetime import date
 import numpy as np
 import pandas as pd
 
-from config import DATA, ROOT, connect
+from config import DATA, MAP_DATA, connect
 from snapshot import snapshot
 
 GROUPS_CSV = DATA / "brand_groups.csv"
@@ -26,7 +26,7 @@ HIST_YEARS = list(range(2006, 2026))
 # the slider never presents it as a year-end.
 LIVE_YEAR = 2026
 YEARS = HIST_YEARS + [LIVE_YEAR]
-OUT_DIR = ROOT / "web" / "data"
+OUT_DIR = MAP_DATA
 
 # Ownership is a fixed 3-value domain; the map's color encoding depends on the
 # order, so it is pinned here rather than discovered from the data.

@@ -18,6 +18,10 @@ python src/export_map.py        # 21 map steps; aborts if any count disagrees
 python src/build_standalone.py  # dist/snap-map.html
 python -m analysis.left_2026    # from src/: stores that left SNAP in 2026, plus the map PNG
 python src/tieout_live.py       # recompute from the raw files, write TIEOUT.md
+
+python src/update_map.py        # map in the new site design, on USDA's newest live list:
+                                # dist/snap-map-v2.html, built from its own database copy
+SNAP_DB=snap-map.duckdb python src/tieout_map.py   # recompute it, write TIEOUT_MAP.md
 ```
 
 ## Sources
@@ -124,7 +128,7 @@ category, not a chain-supermarket one.
   construction.
 - **Geocoding is not clean.** Three flags gate what is mappable:
   `geocode_missing` (4,542 with no coordinates), `geocode_offshore` (40 placed
-  outside the US entirely — 37 Guam stores in Israel, the Philippines, Mexico
+  outside the US entirely — 38 Guam stores in Israel, the Philippines, Mexico
   and Europe, a California Big Lots in Caracas, and a "China, Texas" Dollar
   General in Tibet), and `state_mismatch` (6 inside the US
   but in the wrong state, like a Dime Box, Texas grocery in Pennsylvania). Use

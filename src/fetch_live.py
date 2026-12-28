@@ -35,7 +35,7 @@ PAGE = 2000
 
 def _get(url, params):
     q = urllib.parse.urlencode({**params, "f": "json"})
-    req = urllib.request.Request(f"{url}?{q}", headers={"User-Agent": "Data4ThePeople SNAP research"})
+    req = urllib.request.Request(f"{url}?{q}", headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=180) as r:
         d = json.load(r)
     if "error" in d:

@@ -13,6 +13,8 @@ __pycache__/
 # Derived — rebuild with `python src/pipeline.py`
 data/snap.duckdb
 data/snap.duckdb.wal
+# The map's own copy, on a newer live list — rebuild with `python src/update_map.py`.
+data/snap-map.duckdb*
 data/raw/hist.csv
 
 # The source zip is 23MB; keep it out of git and re-fetch when needed.
@@ -33,6 +35,7 @@ data/raw/cb_2020_us_state_20m.shp
 # so every rebuild adds roughly that much to history for good.
 dist/*
 !dist/snap-map.html
+!dist/snap-map-v2.html
 
 # Cached deck.gl runtime for the standalone build.
 data/vendor/
@@ -40,6 +43,7 @@ data/vendor/
 # Map payload (11.6MB) — regenerate with `python src/export_map.py`.
 # Commit deliberately only when deploying to GitHub Pages.
 web/data/
+web/v2/data/
 
 # data/brands.csv is deliberately NOT ignored — it is hand-curated source.
 

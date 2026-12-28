@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNAP retailers, 2006–2026</title>
+<meta name="description" content="Interactive map of the stores USDA authorized to accept SNAP, by year, owner, store format and retailer.">
+<style>
+/* ==== d4tp_chart.css (pasted from ~/.claude/d4tp-process; do not edit here) ==== */
+/*__D4CSS__*/
+/* ==== this map ==== */
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div class="wrap d4-viz" id="wrap">
+  <header class="page-only">
+    <p class="d4-kicker">SNAP retailers, 2006–2026</p>
+    <p class="caption">Every store USDA authorized to accept SNAP, one dot per store.</p>
+  </header>
+
+  <div class="top">
+    <div class="yearrow">
+      <button class="d4-button" id="play" aria-pressed="false">Play years</button>
+      <input type="range" id="year" min="0" max="20" value="20" step="1" aria-label="Year">
+      <output id="yearOut" for="year"></output>
+      <span id="count" class="count"></span>
+    </div>
+    <div class="d4-controls">
+      <div class="ctl">
+        <span class="d4-kicker" id="colorLbl">Color by</span>
+        <div class="d4-seg" id="colorMode" role="radiogroup" aria-labelledby="colorLbl">
+          <label><input type="radio" name="color" value="ownership" checked>Owner</label>
+          <label><input type="radio" name="color" value="format">Format</label>
+          <label><input type="radio" name="color" value="group">Retailer</label>
+          <label><input type="radio" name="color" value="single">None</label>
+        </div>
+      </div>
+      <div class="ctl">
+        <span class="d4-kicker" id="regionLbl">Go to</span>
+        <div class="d4-seg" id="regions" role="radiogroup" aria-labelledby="regionLbl">
+          <label><input type="radio" name="region" value="conus" checked>Lower 48</label>
+          <label><input type="radio" name="region" value="ak"><span class="long">Alaska</span><span class="short">AK</span></label>
+          <label><input type="radio" name="region" value="hi"><span class="long">Hawaii</span><span class="short">HI</span></label>
+          <label><input type="radio" name="region" value="vi"><span class="long">Virgin Islands</span><span class="short">VI</span></label>
+          <label><input type="radio" name="region" value="pac">Guam</label>
+        </div>
+      </div>
+      <label class="ctl"><span class="d4-kicker">Dot size</span>
+        <input type="range" id="dotSize" min="0.6" max="6" value="0.6" step="0.2"></label>
+    </div>
+    <ul class="d4-legend" id="legend" aria-label="Dot colors"></ul>
+  </div>
+
+  <div id="map">
+    <div id="mapctl">
+      <button data-ctl="in" title="Zoom in" aria-label="Zoom in">+</button>
+      <button data-ctl="out" title="Zoom out" aria-label="Zoom out">−</button>
+      <button data-ctl="fit" title="Zoom to the stores shown" aria-label="Zoom to the stores shown">⤢</button>
+      <button data-ctl="home" title="Reset the view" aria-label="Reset the view">⌂</button>
+      <button data-ctl="full" title="Full screen" aria-label="Full screen">⛶</button>
+    </div>
+    <div class="d4-tooltip" id="tooltip" role="status"></div>
+    <div id="loading">Loading the map…</div>
+  </div>
+
+  <!-- In a narrow frame the two lists share the space, one at a time. -->
+  <div class="tabs d4-seg" id="tabs" role="radiogroup" aria-label="Filter by">
+    <label><input type="radio" name="tab" value="format" checked>Store format</label>
+    <label><input type="radio" name="tab" value="brand">Retailer</label>
+  </div>
+
+  <section class="lists" id="lists" data-tab="format" aria-label="Filters">
+    <div class="col" id="panel">
+      <div class="col-head">
+        <span class="d4-kicker">Store format</span>
+        <span><button class="d4-button" data-all="format">Show all</button>
+          <button class="d4-button" data-none="format">Clear</button></span>
+      </div>
+      <div class="slots" id="fmtSlots" hidden>
+        <p class="d4-note">Pick up to three formats to color. The rest stay gray.</p>
+        <div class="picks">
+          <select class="d4-menu" data-fslot="0" aria-label="First format to color"></select>
+          <select class="d4-menu" data-fslot="1" aria-label="Second format to color"></select>
+          <select class="d4-menu" data-fslot="2" aria-label="Third format to color"></select>
+        </div>
+      </div>
+      <div id="formats" class="list"></div>
+    </div>
+
+    <div class="col" id="panel-right">
+      <div class="col-head">
+        <span class="d4-kicker">Retailer</span>
+        <span><button class="d4-button" data-all="brand">Show all</button>
+          <button class="d4-button" data-none="brand">Clear</button></span>
+      </div>
+      <input type="search" id="brandSearch" aria-label="Search retailers" autocomplete="off">
+      <div class="slots" id="slots" hidden>
+        <p class="d4-note">Pick up to three retailers or parent companies to color.</p>
+        <div class="picks">
+          <select class="d4-menu" data-slot="0" aria-label="First retailer to color"></select>
+          <select class="d4-menu" data-slot="1" aria-label="Second retailer to color"></select>
+          <select class="d4-menu" data-slot="2" aria-label="Third retailer to color"></select>
+        </div>
+        <label class="d4-check"><input type="checkbox" id="onlySlots"> Show only these on the map</label>
+      </div>
+      <div id="brands" class="list"></div>
+    </div>
+  </section>
+
+  <p class="d4-footer" id="footer">
+    <span>Built by <b>Data 4 The People</b>. Source: USDA. <span id="through"></span>
+      Base map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+      contributors, © <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>.</span>
+    <span class="links">
+      <button class="d4-disclose" id="notes-btn" aria-expanded="false" aria-controls="notes">Notes and disclaimers</button>
+      <a href="https://github.com/Data4ThePeople/SNAP_Locations#readme" target="_blank" rel="noopener">How we built this</a>
+    </span>
+  </p>
+
+  <div class="d4-notes" id="notes" hidden>
+    <p>A store appears in a year if it was authorized on <strong>Dec 31</strong> of that
+      year. <span id="nShort"></span> stores (<span id="pctShort"></span>) opened and
+      closed between two Dec 31sts and never appear. Stores without usable coordinates
+      are excluded.</p>
+    <p>The last step, <strong data-live="label"></strong>, is USDA's live retailer
+      list as it stood that day, not a Dec 31 count. Stores already in the
+      historical file keep their format there. The <span data-live="only"></span>
+      stores that are not in the historical file carry USDA's broader live types, so some
+      groceries and specialty stores show as "size not given" or "type not
+      given". Restaurant Meals Program sites and farmers-market entries that the
+      historical file has never carried are left out.</p>
+    <p>Source: USDA Food and Nutrition Administration, SNAP Retailer
+      Locator Historical Data, 2005–2025, and the live SNAP retailer locator feed.</p>
+  </div>
+
+  <div class="page-only">
+    <details>
+      <summary>Show the yearly numbers as a table</summary>
+      <div class="tblwrap"><table id="table"></table></div>
+    </details>
+  </div>
+</div>
+<!--__SCRIPTS__-->
+</body>
+</html>

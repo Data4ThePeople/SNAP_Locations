@@ -1,4 +1,4 @@
-"""Load the newest live-feed snapshot into `live_store`, classified like dim_store.
+"""Load one live-feed snapshot (config.LIVE_SNAPSHOT) into `live_store`, classified like dim_store.
 
 One row per store in the snapshot. A store whose Record_ID is in the historical
 file keeps that file's format, ownership, brand and coordinates, so a dot does
@@ -33,7 +33,7 @@ import pandas as pd
 from brands import normalize, resolve
 from classify import (BANNER_CATEGORIES, CHAIN_CATEGORIES, DOLLAR_FORMAT,
                       INDEPENDENT_MAX_LOCATIONS, UNKNOWN_CATEGORIES)
-from config import IN_US_SQL, connect
+from config import IN_US_SQL, LIVE_SNAPSHOT, connect
 from fetch_live import LIVE_DIR
 from load import STATE_BUFFER_DEG
 
@@ -60,15 +60,15 @@ EXCLUDED_TYPES = {"Restaurant Meals Program": "restaurant meals program",
                   "Farmers and Markets": "farmers-market entity not in the historical file"}
 
 
-def latest_snapshot():
-    files = sorted(LIVE_DIR.glob("snap-live-*.csv.gz"))
-    if not files:
-        raise SystemExit("No live snapshot. Run src/fetch_live.py first.")
-    return files[-1]
+def chosen_snapshot():
+    path = LIVE_DIR / f"snap-live-{LIVE_SNAPSHOT}.csv.gz"
+    if not path.exists():
+        raise SystemExit(f"No live snapshot {path.name}. Run src/fetch_live.py first.")
+    return path
 
 
 def load_live() -> None:
-    path = latest_snapshot()
+    path = chosen_snapshot()
     snap_date = path.name[len("snap-live-"):-len(".csv.gz")]
     con = connect()
     con.execute(f"""
