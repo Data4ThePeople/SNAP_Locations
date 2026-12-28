@@ -1,9 +1,9 @@
-"""Charts and covers for four posts of the August 2026 series, redrawn in the new site design.
+"""Charts and covers for six posts of the August 2026 series, redrawn in the new site design.
 
-stocking-rule, dollar-store-domination, chain-pharmacies and diverging-two-americas
-(December 28, 2026). Follows ~/.claude/d4tp-process/CHARTS.md, "Rebuilding an older chart":
-only the look changes. Numbers come from the saved, tied-out files reports/data/post1.json,
-post4.json, post5.json and post7.json. Map dots are read again from data/snap.duckdb with the
+stocking-rule, dollar-store-domination, chain-pharmacies, diverging-two-americas,
+super-stores and convenience-stores (December 28, 2026). Follows ~/.claude/d4tp-process/CHARTS.md, "Rebuilding an older chart":
+only the look changes. Numbers come from the saved, tied-out files
+reports/data/post1.json, post3.json, post4.json, post5.json, post6.json and post7.json. Map dots are read again from data/snap.duckdb with the
 same queries the old covers used, and the counts must match the published ones.
 
 Each chart writes a PNG, a CSV (date, value, series) and a .meta.json to
@@ -91,21 +91,24 @@ class Post:
             ax.yaxis.tick_right()
         self.out(fig, stem, [(date, v, n.replace("\n", " ")) for n, v in zip(names, vals)], **meta)
 
-    def lines(self, stem, years, series, *, top, step, xticks, nudge=None, **meta):
+    def lines(self, stem, years, series, *, top, step, xticks, nudge=None, bottom=0, first_tick=0, names_only=False,
+              **meta):
         """series = [(name, values)] in slot order, labeled at the line ends."""
         fig, ax = d4.figure()
         for slot, (name, v) in enumerate(series):
             ax.plot(years, v, color=d4.SERIES[slot], lw=3.2, zorder=4 if slot == 0 else 3)
             ax.plot(years[-1], v[-1], "o", color=d4.SERIES[slot], zorder=5, clip_on=False)
-            ax.annotate(f"{name}\n{v[-1]:,}" if len(series) <= 4 and v[-1] else f"{name}, {v[-1]:,}",
+            label = name if names_only else (
+                f"{name}\n{v[-1]:,}" if len(series) <= 4 and v[-1] else f"{name}, {v[-1]:,}")
+            ax.annotate(label,
                         (years[-1], v[-1]), xytext=(12, (nudge or {}).get(name, 0)),
                         textcoords="offset points", ha="left", va="center", linespacing=1.15,
                         fontsize=d4.TICK_PT, color=d4.SERIES_TEXT[slot], annotation_clip=False, **BOLD)
         ax.set_xticks(xticks)
         ax.set_xlim(years[0] - 0.3, years[-1])
-        ax.set_yticks(range(0, top + 1, step), [f"{t:,}" for t in range(0, top + 1, step)])
-        ax.set_ylim(0, top)
-        self.out(fig, stem, [(y, a, n) for n, v in series for y, a in zip(years, v)], cadence="yearly", **meta)
+        ax.set_yticks(range(first_tick, top + 1, step), [f"{t:,}" for t in range(first_tick, top + 1, step)])
+        ax.set_ylim(bottom, max(top, max(max(v) for _, v in series) * 1.02))
+        self.out(fig, stem, [(y, a, n.replace("\n", " ")) for n, v in series for y, a in zip(years, v)], cadence="yearly", **meta)
 
     def table(self, stem, head, rows, xs, *, height, csv_rows, bold=None, **meta):
         """A table as a picture. xs = right edge of each column (the first is a left edge)."""
@@ -167,6 +170,17 @@ def us_map(ax, layers):
     ax.set_xlim(p[:, 0].min(), p[:, 0].max())
     ax.set_ylim(p[:, 1].min(), p[:, 1].max())
     ax.set_aspect("equal")
+
+
+def legend(fig, names, y, size=d4.TICK_PT, gap=0.04):
+    """Series names in their own colors, centered on one line."""
+    rend = fig.canvas.get_renderer()
+    ts = [fig.text(0, y, n, fontsize=size, color=d4.SERIES_TEXT[i], va="center", **BOLD) for i, n in enumerate(names)]
+    ws = [t.get_window_extent(rend).width / fig.bbox.width for t in ts]
+    x = (1 - sum(ws) - gap * (len(ts) - 1)) / 2
+    for t, w in zip(ts, ws):
+        t.set_x(x)
+        x += w + gap
 
 
 def must(name, got, want):
@@ -418,14 +432,7 @@ def diverging_two_americas(con):
         ax.text(0, -0.17, f"{mix[y]['total']:,}\nstores", ha="center", va="center", fontsize=12, color=d4.TEXT_MUTED)
         ax.set_xlim(-1.5, 1.5)
         ax.set_ylim(-1.25, 1.3)
-    rend = fig.canvas.get_renderer()
-    ts = [fig.text(0, 0.07, n, fontsize=d4.TICK_PT, color=d4.SERIES_TEXT[i], va="center", **BOLD)
-          for i, (n, _, _) in enumerate(order)]
-    ws = [t.get_window_extent(rend).width / fig.bbox.width for t in ts]
-    x = (1 - sum(ws) - 0.04 * 3) / 2
-    for t, w in zip(ts, ws):
-        t.set_x(x)
-        x += w + 0.04
+    legend(fig, [n for n, _, _ in order], 0.07)
     p.out(fig, "02-mix-2006-2025", rows, title="Grocery and pharmacy fell from half to under a third",
           caption="Percent of SNAP-authorized stores in the 1,068 ZIP codes that lost their last chain pharmacy.",
           alt="Two donut charts of SNAP-authorized stores by type in the same ZIP codes. In 2006, of 12,707 stores: "
@@ -485,8 +492,165 @@ def diverging_two_americas(con):
             [(now, DOTS, 1.0, 0.5), (gone, BLUE, 5, 0.95)])
 
 
+def super_stores(con):
+    p, ru = Post("super-stores"), load(3)["rucc"]
+    f = ru["formats"]
+    yrs = list(range(2006, 2026))
+    seg = lambda k, a: [f[k][a][str(y)] for y in yrs]  # noqa: E731
+    idx = lambda v: [round(100 * x / v[0], 1) for x in v]  # noqa: E731
+    chg = lambda k, a: 100 * (seg(k, a)[-1] / seg(k, a)[0] - 1)  # noqa: E731
+    p.key_figures([(f"+{chg('Super Store', 'metro'):.0f}%",
+                    f"change in metro super stores since 2006; nonmetro ones fell {-chg('Super Store', 'nonmetro'):.0f}%"),
+                   (f"{ru['pop_nonmetro'] / 1e6:.1f} million", "Americans live in nonmetro counties"),
+                   (f"+{chg('Dollar Store', 'nonmetro'):.0f}%", "change in nonmetro dollar stores since 2006")],
+                  "Three key figures: metro super stores are up 33% since 2006, while nonmetro ones fell 5%. 46.3 million "
+                  "Americans live in nonmetro counties. Nonmetro dollar stores are up 286% since 2006.")
+    p.lines("01-metro-vs-nonmetro", yrs,
+            [("Super stores,\nmetro", idx(seg("Super Store", "metro"))),
+             ("Supermarkets,\nmetro", idx(seg("Supermarket", "metro"))),
+             ("Super stores,\nnonmetro", idx(seg("Super Store", "nonmetro"))),
+             ("Supermarkets,\nnonmetro", idx(seg("Supermarket", "nonmetro")))],
+            top=130, step=10, bottom=87, first_tick=90, names_only=True, xticks=[2006, 2010, 2015, 2020, 2025],
+            nudge={"Super stores,\nnonmetro": 24, "Supermarkets,\nnonmetro": -14},
+            source=USDA + "; USDA ERS Rural-Urban Continuum Codes",
+            title="Metro America gained big stores. Nonmetro America lost them.",
+            caption="SNAP-authorized stores on December 31 of each year, with 2006 set to 100. The scale does not start "
+                    "at zero.",
+            alt="Line chart of SNAP-authorized super stores and supermarkets, 2006 to 2025, with 2006 set to 100. In metro "
+                "counties, super stores climb to 133 and supermarkets to 112. In nonmetro counties, super stores end near "
+                "95 and supermarkets near 93. Nonmetro super stores drop sharply in 2020, when Kmart closed stores.")
+
+    def share(k):
+        c = f[k]["by_code"]
+        d = {a: v["2025"] - v["2006"] for a, v in c.items()}
+        return round(100 * d["1"] / sum(d.values()))
+    p.bars("02-metro-1m-share", [("Super stores", share("Super Store"), ""), ("Supermarkets", share("Supermarket"), "")],
+           fmt=lambda v: f"{v}%", height=700, date="2006 to 2025",
+           color=lambda n: BLUE if n == "Super stores" else d4.SERIES[1],
+           source=USDA + "; USDA ERS Rural-Urban Continuum Codes",
+           title="The million-person metros took almost all of the growth",
+           caption="Percent of each format’s net growth in SNAP-authorized stores, 2006 to 2025, that was in metro areas "
+                   "of a million people or more.",
+           alt="Bar chart of the share of net growth in SNAP-authorized stores, 2006 to 2025, that was in metro areas of a "
+               "million people or more. Super stores: 74%. Supermarkets: 95%.")
+    rungs = ["1  metro of 1M+", "2  metro 250k–1M", "3  metro under 250k", "4  town of 20k+, near metro",
+             "5  town of 20k+, remote", "6  town of 5–20k, near metro", "7  town of 5–20k, remote", "8  rural, near metro",
+             "9  rural, remote"]
+    kinds = [("Super stores", "Super Store"), ("Supermarkets", "Supermarket"), ("Dollar", "Dollar Store"),
+             ("Convenience", "Convenience Store"), ("Small grocery", "Grocery (Small)")]
+    val = [[100 * (f[k]["by_code"][str(c)]["2025"] / f[k]["by_code"][str(c)]["2006"] - 1) for _, k in kinds]
+           for c in range(1, 10)]
+    fig = plt.figure(figsize=(8, 7), dpi=d4.DPI)
+    ax = fig.add_axes([0.385, 0.07, 0.585, 0.85])
+    for row, vs in enumerate(val):
+        ax.axhline(row, color=d4.GRID, lw=0.8, zorder=1)
+        groups = []                                    # dots too close to tell apart are stacked, as in the old chart
+        for v, i in sorted((v, i) for i, v in enumerate(vs)):
+            if groups and v - groups[-1][-1][0] < 11:
+                groups[-1].append((v, i))
+            else:
+                groups.append([(v, i)])
+        for g in groups:
+            for n, (v, i) in enumerate(g):
+                ax.plot(v, row + (n - (len(g) - 1) / 2) * 0.27, "o", ms=9, color=d4.SERIES[i], mec="white", mew=1,
+                        zorder=3)
+    ax.axvline(0, color=d4.TEXT_MUTED, lw=1.2, zorder=2)
+    ax.axhline(2.5, color=d4.TEXT_MUTED, lw=1, ls=(0, (4, 4)), zorder=2)
+    ax.set_yticks(range(9), rungs)
+    ax.tick_params(axis="y", labelcolor=d4.TEXT, labelsize=d4.NOTE_PT)
+    ax.set_ylim(8.6, -0.6)
+    ax.set_xlim(-80, 370)
+    ax.set_xticks([0, 100, 200, 300], ["0%", "+100%", "+200%", "+300%"])
+    ax.grid(False, axis="y")
+    ax.grid(True, axis="x")
+    legend(fig, [n for n, _ in kinds], 0.965, size=d4.NOTE_PT, gap=0.022)
+    p.out(fig, "03-rucc-gradient", [("2006 to 2025", round(v, 1), f"{rungs[c]}: {kinds[i][1]}")
+                                    for c, vs in enumerate(val) for i, v in enumerate(vs)],
+          source=USDA + "; USDA ERS Rural-Urban Continuum Codes",
+          title="Dollar stores grow everywhere. Others grow where people are.",
+          caption="Percent change in SNAP-authorized stores, 2006 to 2025, by Rural-Urban Continuum Code. The dashed line "
+                  "separates metro counties, above, from nonmetro ones. Near metro means next to a metro area.",
+          alt="Dot chart of the percent change in SNAP-authorized stores, 2006 to 2025, for nine kinds of county, from metros "
+              "of a million or more down to remote rural counties. Dollar stores grow 270% to 348% on every row. "
+              "Convenience stores fade from 105% to 20%. Super stores and supermarkets grow in metro counties and mostly "
+              "shrink in nonmetro ones. Small grocery shrinks on eight of nine rows.")
+    from analysis import rucc
+    lookup, _ = rucc.load()
+    xy, n = {True: [], False: []}, {True: 0, False: 0}
+    for lon, lat, st, cty, c in con.execute(f"""
+            SELECT p.longitude, p.latitude, p.state, p.county, count(DISTINCT s.record_id)
+            FROM panel p JOIN fact_spell s USING(record_id)
+            WHERE p.format IN ('Dollar Store', 'Convenience Store') AND NOT s.date_anomaly
+              AND {ACTIVE.format(y=2025)} GROUP BY 1, 2, 3, 4""").fetchall():
+        k = lookup(st, cty)
+        if k is None:
+            continue
+        n[k <= 3] += c
+        if usmap.LO48[0] <= lon <= usmap.LO48[2] and usmap.LO48[1] <= lat <= usmap.LO48[3]:
+            xy[k <= 3].append((lon, lat))
+    must("nonmetro dollar and convenience stores", n[False], 33521)
+    metro, rest = (usmap.albers(*zip(*xy[a])) for a in (True, False))
+    p.cover(["Super stores", "for some"], ["Dollar and convenience", "stores outside the metros"],
+            [(metro, DOTS, 0.9, 0.45), (rest, BLUE, 2.2, 0.85)])
+
+
+def convenience_stores(con):
+    p, d = Post("convenience-stores"), load(6)
+    st, surv = d["stock"], {r["segment"]: r["rate"] for r in d["survival"]}
+    mu, cy = (d["fuel_margin"]["companies"][k] for k in ("Murphy USA", "Casey's General Stores"))
+    fuel = st["series"]["chains that sell fuel"]
+    p.key_figures([(f"+{100 * (fuel[-1] / fuel[0] - 1):.0f}%", "change in chains that sell fuel since 2006"),
+                   (f"{surv['chains that sell fuel']}%",
+                    f"of their 2008–2012 stores are still authorized, against {surv['single-owner stores']}% for single-owner "
+                    "stores"),
+                   (f"+{mu['pct']:.0f}%", "change in Murphy USA’s fuel margin per gallon after 2020")],
+                  "Three key figures: chains that sell fuel are up 258% since 2006. 78.7% of their stores from 2008 to 2012 "
+                  "are still authorized, against 14.2% for single-owner stores. Murphy USA's fuel margin per gallon grew "
+                  "103% after 2020.")
+    order = [("Chains that\nsell fuel", "chains that sell fuel"), ("Single-owner\nstores", "single-owner stores"),
+             ("Dollar stores", "dollar stores"), ("Other chains", "other chains")]
+    p.lines("01-growth-by-owner", st["years"],
+            [(n, [round(100 * v / st["series"][k][0], 1) for v in st["series"][k]]) for n, k in order],
+            top=400, step=100, names_only=True, xticks=[2006, 2010, 2015, 2020, 2025],
+            nudge={"Dollar stores": 7, "Chains that\nsell fuel": -3},
+            title="Only the fuel chains kept pace with the dollar store",
+            caption="SNAP-authorized stores on December 31 of each year, with 2006 set to 100.",
+            alt="Line chart of SNAP-authorized stores on December 31 of each year, 2006 to 2025, with 2006 set to 100. Dollar "
+                "stores, the benchmark, reach 407. Chains that sell fuel track them closely and reach 358. Other chains "
+                "reach 263. Single-owner stores level off after 2013 and end at 160.")
+    yrs = list(range(2016, 2026))
+    p.lines("02-fuel-margin", yrs, [("Casey’s", [cy["series"][str(y)] for y in yrs]),
+                                    ("Murphy USA", [mu["series"][str(y)] for y in yrs])],
+            top=40, step=10, names_only=True, xticks=[2016, 2019, 2022, 2025],
+            source="Murphy USA and Casey's annual reports (Form 10-K)",
+            title="Fuel profit doubled after 2020 and stayed there",
+            caption="Cents earned per gallon of fuel sold. Casey’s fiscal year ends in April.",
+            alt="Line chart of retail fuel margin in cents per gallon, 2016 to 2025, from company 10-K filings. Casey's climbs "
+                "from about 19 cents before 2020 to about 39. Murphy USA climbs from about 13 cents to about 28. Both "
+                "roughly double after 2020 and neither returns to its old range.")
+    p.bars("03-survival-by-owner", [(n, surv[k], "") for n, k in (("Chains that\nsell fuel", "chains that sell fuel"),
+                                    ("Dollar stores", "dollar stores"), ("Other chains", "other chains"),
+                                    ("Single-owner\nstores", "single-owner stores"))],
+           fmt=lambda v: f"{v}%", height=900, date="2025-12-31",
+           color=lambda n: BLUE if n.startswith("Chains") else d4.SERIES[1] if n.startswith("Single") else GRAY,
+           title="A chain store stays. A single-owner store usually does not.",
+           caption="Percent of stores that joined SNAP in 2008 to 2012 that were still authorized in 2025.",
+           alt="Bar chart of the share of stores that joined SNAP in 2008 to 2012 and were still authorized in 2025. Chains "
+               "that sell fuel: 78.7%. Dollar stores: 78.2%. Other chains: 33.1%. Single-owner stores: 14.2%.")
+    from analysis.post6_fuel import FUEL_FORWARD
+    ff = ",".join("'" + b.replace("'", "''") + "'" for b in FUEL_FORWARD)
+    conv = "p.format = 'Convenience Store' AND "
+    blue, nf = points(con, conv + f"p.brand IN ({ff})", 2025)
+    rest, nr = points(con, conv + f"(p.brand IS NULL OR p.brand NOT IN ({ff}))", 2025)
+    must("fuel chain stores", nf, fuel[-1])
+    must("other convenience stores", nr, 95685)
+    p.cover(["The fuel", "advantage"], ["Convenience store chains", "that sell fuel"],
+            [(rest, DOTS, 1.0, 0.5), (blue, BLUE, 1.8, 0.85)])
+
+
 POSTS = {"stocking-rule": stocking_rule, "dollar-store-domination": dollar_store_domination,
-         "chain-pharmacies": chain_pharmacies, "diverging-two-americas": diverging_two_americas}
+         "chain-pharmacies": chain_pharmacies, "diverging-two-americas": diverging_two_americas,
+         "super-stores": super_stores, "convenience-stores": convenience_stores}
 
 
 def main():

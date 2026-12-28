@@ -1,0 +1,11 @@
+{
+  "title": "Fuel profit doubled after 2020 and stayed there",
+  "caption": "Cents earned per gallon of fuel sold. Casey’s fiscal year ends in April.",
+  "source": "Murphy USA and Casey's annual reports (Form 10-K)",
+  "source_ids": [],
+  "alt": "Line chart of retail fuel margin in cents per gallon, 2016 to 2025, from company 10-K filings. Casey's climbs from about 19 cents before 2020 to about 39. Murphy USA climbs from about 13 cents to about 28. Both roughly double after 2020 and neither returns to its old range.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

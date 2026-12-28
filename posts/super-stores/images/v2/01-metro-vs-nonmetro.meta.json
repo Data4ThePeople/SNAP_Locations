@@ -1,0 +1,11 @@
+{
+  "title": "Metro America gained big stores. Nonmetro America lost them.",
+  "caption": "SNAP-authorized stores on December 31 of each year, with 2006 set to 100. The scale does not start at zero.",
+  "source": "USDA, SNAP retailer historical data; USDA ERS Rural-Urban Continuum Codes",
+  "source_ids": [],
+  "alt": "Line chart of SNAP-authorized super stores and supermarkets, 2006 to 2025, with 2006 set to 100. In metro counties, super stores climb to 133 and supermarkets to 112. In nonmetro counties, super stores end near 95 and supermarkets near 93. Nonmetro super stores drop sharply in 2020, when Kmart closed stores.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

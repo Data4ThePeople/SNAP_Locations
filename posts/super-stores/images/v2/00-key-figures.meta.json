@@ -1,0 +1,11 @@
+{
+  "title": "Key figures",
+  "caption": "",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Three key figures: metro super stores are up 33% since 2006, while nonmetro ones fell 5%. 46.3 million Americans live in nonmetro counties. Nonmetro dollar stores are up 286% since 2006.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Dollar stores grow everywhere. Others grow where people are.",
+  "caption": "Percent change in SNAP-authorized stores, 2006 to 2025, by Rural-Urban Continuum Code. The dashed line separates metro counties, above, from nonmetro ones. Near metro means next to a metro area.",
+  "source": "USDA, SNAP retailer historical data; USDA ERS Rural-Urban Continuum Codes",
+  "source_ids": [],
+  "alt": "Dot chart of the percent change in SNAP-authorized stores, 2006 to 2025, for nine kinds of county, from metros of a million or more down to remote rural counties. Dollar stores grow 270% to 348% on every row. Convenience stores fade from 105% to 20%. Super stores and supermarkets grow in metro counties and mostly shrink in nonmetro ones. Small grocery shrinks on eight of nine rows.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

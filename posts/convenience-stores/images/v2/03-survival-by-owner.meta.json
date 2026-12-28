@@ -1,0 +1,11 @@
+{
+  "title": "A chain store stays. A single-owner store usually does not.",
+  "caption": "Percent of stores that joined SNAP in 2008 to 2012 that were still authorized in 2025.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Bar chart of the share of stores that joined SNAP in 2008 to 2012 and were still authorized in 2025. Chains that sell fuel: 78.7%. Dollar stores: 78.2%. Other chains: 33.1%. Single-owner stores: 14.2%.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

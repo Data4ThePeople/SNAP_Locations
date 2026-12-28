@@ -1,0 +1,11 @@
+{
+  "title": "The million-person metros took almost all of the growth",
+  "caption": "Percent of each format’s net growth in SNAP-authorized stores, 2006 to 2025, that was in metro areas of a million people or more.",
+  "source": "USDA, SNAP retailer historical data; USDA ERS Rural-Urban Continuum Codes",
+  "source_ids": [],
+  "alt": "Bar chart of the share of net growth in SNAP-authorized stores, 2006 to 2025, that was in metro areas of a million people or more. Super stores: 74%. Supermarkets: 95%.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

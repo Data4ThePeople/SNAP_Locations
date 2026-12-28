@@ -1,0 +1,11 @@
+{
+  "title": "Key figures",
+  "caption": "",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Three key figures: chains that sell fuel are up 258% since 2006. 78.7% of their stores from 2008 to 2012 are still authorized, against 14.2% for single-owner stores. Murphy USA's fuel margin per gallon grew 103% after 2020.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}
