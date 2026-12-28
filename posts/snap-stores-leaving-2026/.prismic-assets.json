@@ -75,5 +75,82 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/cfIQxmXsprb-JOww_snap-stores-leaving-2026-hero-1680x1080.png?auto=format,compress",
     "stamp": "410162:1794313316"
+  },
+  "images/v2/01-exits-by-year.png": {
+    "id": "IS6Jij1WohBC8qAK",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/IS6Jij1WohBC8qAK_01-exits-by-year.png?auto=format,compress",
+    "stamp": "62428:1798480244"
+  },
+  "images/v2/02-extra-exits-by-type.png": {
+    "id": "zoWpcker2E3zp6eZ",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/zoWpcker2E3zp6eZ_02-extra-exits-by-type.png?auto=format,compress",
+    "stamp": "56469:1798480244"
+  },
+  "images/v2/03-independents-trend.png": {
+    "id": "QJiefwl9Qt8hWQte",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/QJiefwl9Qt8hWQte_03-independents-trend.png?auto=format,compress",
+    "stamp": "81950:1798480244"
+  },
+  "images/v2/04-independents-map.png": {
+    "id": "7jMCMJ_ewIZJ2QI4",
+    "width": 1800,
+    "height": 1290,
+    "url": "https://images.prismic.io/data4thepeople/7jMCMJ_ewIZJ2QI4_04-independents-map.png?auto=format,compress",
+    "stamp": "702065:1798480245"
+  },
+  "images/v2/05-places.png": {
+    "id": "S8w42NBMixcwgSdW",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/S8w42NBMixcwgSdW_05-places.png?auto=format,compress",
+    "stamp": "82715:1798480245"
+  },
+  "images/v2/06-nyc-trend.png": {
+    "id": "sxVWRDDvnmZWzyjV",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/sxVWRDDvnmZWzyjV_06-nyc-trend.png?auto=format,compress",
+    "stamp": "87732:1798480245"
+  },
+  "images/v2/07-nyc-map.png": {
+    "id": "PHDbOXSzviDoycBD",
+    "width": 1600,
+    "height": 1689,
+    "url": "https://images.prismic.io/data4thepeople/PHDbOXSzviDoycBD_07-nyc-map.png?auto=format,compress",
+    "stamp": "472001:1798480246"
+  },
+  "images/v2/08-exits-per-new-store.png": {
+    "id": "pKpJXf5rMGtc4EM1",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/pKpJXf5rMGtc4EM1_08-exits-per-new-store.png?auto=format,compress",
+    "stamp": "45995:1798480246"
+  },
+  "images/v2/10-enrollment.png": {
+    "id": "_cbr0ipKgKRuJmrv",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/_cbr0ipKgKRuJmrv_10-enrollment.png?auto=format,compress",
+    "stamp": "50890:1798480246"
+  },
+  "images/v2/11-enrollment-change.png": {
+    "id": "SeiqnWGZPMF5CmHy",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/SeiqnWGZPMF5CmHy_11-enrollment-change.png?auto=format,compress",
+    "stamp": "101641:1798480246"
+  },
+  "images/v2/snap-stores-leaving-2026-hero-1680x1080.png": {
+    "id": "LqAEOfqV_2FhEYqs",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/LqAEOfqV_2FhEYqs_snap-stores-leaving-2026-hero-1680x1080.png?auto=format,compress",
+    "stamp": "417320:1798480246"
   }
 }
