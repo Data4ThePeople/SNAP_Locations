@@ -46,5 +46,61 @@
     "width": 1087,
     "height": 488,
     "url": "https://images.prismic.io/data4thepeople/7LtX9Awr0H34ykpY_06-chain-census.png?auto=format,compress"
+  },
+  "images/v2/00-key-figures.png": {
+    "id": "lD2DHu1AbXdR0-8j",
+    "width": 1600,
+    "height": 600,
+    "url": "https://images.prismic.io/data4thepeople/lD2DHu1AbXdR0-8j_00-key-figures.png?auto=format,compress",
+    "stamp": "81437:1798481288"
+  },
+  "images/v2/01-growth.png": {
+    "id": "i-iQ3S2I36ZNt7OE",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/i-iQ3S2I36ZNt7OE_01-growth.png?auto=format,compress",
+    "stamp": "119992:1798481288"
+  },
+  "images/v2/02-retention.png": {
+    "id": "80R9nXH3ObjPCphU",
+    "width": 1600,
+    "height": 1150,
+    "url": "https://images.prismic.io/data4thepeople/80R9nXH3ObjPCphU_02-retention.png?auto=format,compress",
+    "stamp": "95820:1798481288"
+  },
+  "images/v2/03-dollar-only-zips.png": {
+    "id": "VNPm47enFuAHqiPx",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/VNPm47enFuAHqiPx_03-dollar-only-zips.png?auto=format,compress",
+    "stamp": "61680:1798481288"
+  },
+  "images/v2/04-dollar-only-split.png": {
+    "id": "79Oa1d5TpsmWHSC3",
+    "width": 1600,
+    "height": 700,
+    "url": "https://images.prismic.io/data4thepeople/79Oa1d5TpsmWHSC3_04-dollar-only-split.png?auto=format,compress",
+    "stamp": "39778:1798481288"
+  },
+  "images/v2/05-dollar-only-states.png": {
+    "id": "s6y6mVDDmKE1Zxsb",
+    "width": 1600,
+    "height": 1500,
+    "url": "https://images.prismic.io/data4thepeople/s6y6mVDDmKE1Zxsb_05-dollar-only-states.png?auto=format,compress",
+    "stamp": "130606:1798481288"
+  },
+  "images/v2/06-chain-census.png": {
+    "id": "2rXpUi-51nsQmJfE",
+    "width": 1600,
+    "height": 620,
+    "url": "https://images.prismic.io/data4thepeople/2rXpUi-51nsQmJfE_06-chain-census.png?auto=format,compress",
+    "stamp": "58357:1798481289"
+  },
+  "images/v2/dollar-store-domination-hero-1680x1080.png": {
+    "id": "IXf8YzmpuDENFi6X",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/IXf8YzmpuDENFi6X_dollar-store-domination-hero-1680x1080.png?auto=format,compress",
+    "stamp": "352983:1798481289"
   }
 }

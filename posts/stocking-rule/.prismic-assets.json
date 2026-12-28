@@ -22,5 +22,33 @@
     "width": 1547,
     "height": 694,
     "url": "https://images.prismic.io/data4thepeople/sX8GL46x1eIJkmCn_02-worst-case-bands.png?auto=format,compress"
+  },
+  "images/v2/00-key-figures.png": {
+    "id": "dA-iSG4yp20ZHfqX",
+    "width": 1600,
+    "height": 600,
+    "url": "https://images.prismic.io/data4thepeople/dA-iSG4yp20ZHfqX_00-key-figures.png?auto=format,compress",
+    "stamp": "91892:1798481288"
+  },
+  "images/v2/01-worst-case-map.png": {
+    "id": "kZgSpRHr4OH_0FYy",
+    "width": 1800,
+    "height": 1380,
+    "url": "https://images.prismic.io/data4thepeople/kZgSpRHr4OH_0FYy_01-worst-case-map.png?auto=format,compress",
+    "stamp": "589951:1798481288"
+  },
+  "images/v2/02-worst-case-bands.png": {
+    "id": "CHWyNYyMGcqdvJQI",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/CHWyNYyMGcqdvJQI_02-worst-case-bands.png?auto=format,compress",
+    "stamp": "102013:1798481288"
+  },
+  "images/v2/stocking-rule-hero-1680x1080.png": {
+    "id": "hWejLYguwlV7DWOz",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/hWejLYguwlV7DWOz_stocking-rule-hero-1680x1080.png?auto=format,compress",
+    "stamp": "350021:1798481289"
   }
 }

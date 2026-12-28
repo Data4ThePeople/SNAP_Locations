@@ -34,5 +34,47 @@
     "width": 1396,
     "height": 676,
     "url": "https://images.prismic.io/data4thepeople/ZKLOX00HvuQB7fMm_04-grocery-size.png?auto=format,compress"
+  },
+  "images/v2/00-key-figures.png": {
+    "id": "kVms37diNlJAwIiL",
+    "width": 1600,
+    "height": 600,
+    "url": "https://images.prismic.io/data4thepeople/kVms37diNlJAwIiL_00-key-figures.png?auto=format,compress",
+    "stamp": "101379:1798481288"
+  },
+  "images/v2/01-twenty-year-arc.png": {
+    "id": "uNEh4z9ThuVdvmvs",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/uNEh4z9ThuVdvmvs_01-twenty-year-arc.png?auto=format,compress",
+    "stamp": "97296:1798481288"
+  },
+  "images/v2/02-mix-2006-2025.png": {
+    "id": "mPLRQW5u0hI_YFxF",
+    "width": 1600,
+    "height": 980,
+    "url": "https://images.prismic.io/data4thepeople/mPLRQW5u0hI_YFxF_02-mix-2006-2025.png?auto=format,compress",
+    "stamp": "101963:1798481288"
+  },
+  "images/v2/03-pharmacy-size.png": {
+    "id": "zsg4dbM2f-v3CSEd",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/zsg4dbM2f-v3CSEd_03-pharmacy-size.png?auto=format,compress",
+    "stamp": "61311:1798481288"
+  },
+  "images/v2/04-grocery-size.png": {
+    "id": "HKURD1QW_A_SudgU",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/HKURD1QW_A_SudgU_04-grocery-size.png?auto=format,compress",
+    "stamp": "59689:1798481288"
+  },
+  "images/v2/diverging-two-americas-hero-1680x1080.png": {
+    "id": "ttN-jzzr3afETjnk",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/ttN-jzzr3afETjnk_diverging-two-americas-hero-1680x1080.png?auto=format,compress",
+    "stamp": "314205:1798481289"
   }
 }

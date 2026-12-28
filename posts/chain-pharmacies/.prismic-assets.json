@@ -28,5 +28,40 @@
     "width": 1310,
     "height": 809,
     "url": "https://images.prismic.io/data4thepeople/aRx74Um6vuShBwXP_03-states.png?auto=format,compress"
+  },
+  "images/v2/00-key-figures.png": {
+    "id": "VZTLWpVaKe79xS3m",
+    "width": 1600,
+    "height": 600,
+    "url": "https://images.prismic.io/data4thepeople/VZTLWpVaKe79xS3m_00-key-figures.png?auto=format,compress",
+    "stamp": "77393:1798481288"
+  },
+  "images/v2/01-drug-chain-arc.png": {
+    "id": "57h5FQYWreJu2MRR",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/57h5FQYWreJu2MRR_01-drug-chain-arc.png?auto=format,compress",
+    "stamp": "67130:1798481288"
+  },
+  "images/v2/02-chain-table.png": {
+    "id": "2KF6CDnQm_FXDYDx",
+    "width": 1600,
+    "height": 580,
+    "url": "https://images.prismic.io/data4thepeople/2KF6CDnQm_FXDYDx_02-chain-table.png?auto=format,compress",
+    "stamp": "57643:1798481288"
+  },
+  "images/v2/03-states.png": {
+    "id": "aY1rveb2lRLTIjv1",
+    "width": 1600,
+    "height": 1150,
+    "url": "https://images.prismic.io/data4thepeople/aY1rveb2lRLTIjv1_03-states.png?auto=format,compress",
+    "stamp": "121567:1798481288"
+  },
+  "images/v2/chain-pharmacies-hero-1680x1080.png": {
+    "id": "7AEoIzwTCCu2ihar",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/7AEoIzwTCCu2ihar_chain-pharmacies-hero-1680x1080.png?auto=format,compress",
+    "stamp": "245872:1798481288"
   }
 }
