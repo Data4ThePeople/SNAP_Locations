@@ -1,0 +1,11 @@
+{
+  "title": "Key figures",
+  "caption": "",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Three key figures: small grocery businesses fell 16% from 2012 to 2023 by the Census Bureau's count. SNAP's own Small Grocery category fell 46% over the same years. The number of small grocers joining SNAP each year fell 58% from 2012-13 to 2018-19.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

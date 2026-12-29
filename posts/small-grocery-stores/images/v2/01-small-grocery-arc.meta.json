@@ -1,0 +1,11 @@
+{
+  "title": "Authorized small grocers fell by nearly half",
+  "caption": "SNAP-authorized small grocery stores on December 31 of each year.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Line chart of small grocery stores authorized to take SNAP on December 31 of each year, 2007 to 2025. The line rises to a peak of 14,795 stores in 2012, falls steeply through 2019, reaches its low of 7,611 in 2020, and ends at 7,987 in 2025.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

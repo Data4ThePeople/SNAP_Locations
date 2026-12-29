@@ -1,5 +1,10 @@
 """The decisive test for post 2: did small grocers close, or leave the program?
 
+NOTE, December 29, 2026: do not publish the changes this script prints for years after
+2016. It adds up the county files. Since 2017 the Census Bureau leaves a county out when it
+has fewer than three stores of a kind and marks some size classes "N", and the sum reads
+both as zero. Use the national files instead. See "County Business Patterns" in DATASETS.md.
+
 SNAP records cannot separate the two — an ended authorization looks the same
 either way. Census County Business Patterns counts *establishments* regardless of
 whether they accept EBT, so comparing the two series answers it:
@@ -7,9 +12,7 @@ whether they accept EBT, so comparing the two series answers it:
   if establishments held steady while authorizations halved -> they left SNAP
   if both fell together                                     -> they closed
 
-CBP county files download from the Census FTP without an API key. Establishment
-counts are not suppressed (only employment and payroll are), so the size-class
-columns are usable.
+CBP county files download from the Census FTP without an API key.
 
 NAICS 445110 is "Supermarkets and Other Grocery (except Convenience) Stores",
 renamed but substantively unchanged in the 2022 NAICS revision. Convenience

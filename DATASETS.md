@@ -342,6 +342,27 @@ replacement, which makes "not replaced" counts lower, not higher.
 - **Fields used:** `SUMLEV` (050 = county), `STATE` and `COUNTY` (joined as the five-digit GEOID used by the Census county boundaries), `POPESTIMATE2025`.
 - **Used in post 8:** the 59 counties with zero or one SNAP store on November 5, 2026 (22 with none, 37 with one) were home to 77,601 people (13,974 in the counties with none). Listed in `reports/data/post8_beats.json` under `counties_zero_or_one_nov5`.
 
+## County Business Patterns, 2012 and 2023, national files (US Census Bureau)
+
+**What it is.** The number of business locations by industry and staff size, whether or not they take SNAP.
+`cbp12us.zip` and `cbp23us.zip` from `https://www2.census.gov/programs-surveys/cbp/datasets/<year>/`.
+
+**Fields used.** Establishments, all legal forms: all sizes, 1 to 4 staff and 5 to 9 staff. Grocery is NAICS 445110.
+Convenience is 445120 plus 447110, using the 2017 industry codes that the 2023 file still uses.
+
+| Change, 2012 to 2023 | National files |
+|---|---|
+| Grocery, all sizes (66,047 to 62,947) | -4.7% |
+| Grocery, under 10 staff (32,294 to 27,190) | -15.8% |
+| Convenience, all sizes | +7.8% |
+| Convenience, under 10 staff | +2.9% |
+| Convenience, under 5 staff | +14.1% |
+
+**Known trap.** Do not add up the county files. Since 2017 a county is left out when it has fewer than three stores
+of a kind, and some size classes are marked "N". A sum reads both as zero. The posts first published in August 2026
+used county sums (-24.9% for small grocery; +6.4%, -4.6% and +9.7% for convenience) and are corrected as of
+December 29, 2026. Files in `reports/` still hold the first numbers.
+
 ## Curated brand and parent-company files (Data 4 The People)
 
 **What it is.** `data/brands.csv` maps normalized store names to a brand and a

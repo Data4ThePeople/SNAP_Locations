@@ -1,0 +1,11 @@
+{
+  "title": "SNAP’s small grocery count fell more than the Census count",
+  "caption": "Percent change in the number of stores, 2012 to 2023.",
+  "source": "USDA, SNAP retailer historical data; Census County Business Patterns, NAICS 445110",
+  "source_ids": [],
+  "alt": "Bar chart of the percent change in grocery stores from 2012 to 2023, with Census counts in blue and SNAP counts in orange. Census, all grocery: down 4.7%. Census, under 10 staff: down 15.8%. SNAP, all grocery: down 8.3%. SNAP, small grocery: down 46.1%.",
+  "width": "column",
+  "data_through": "2023-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "New York lost the most, by a wide margin",
+  "caption": "Largest percent drops in authorized small grocers, 2012 to 2025, with the number of stores in parentheses. States with at least 150 in 2012.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Bar chart of the eight largest state drops in SNAP-authorized small grocers, 2012 to 2025, among states with at least 150 in 2012. New York: down 64%, from 3,765 stores to 1,356. Illinois: down 61.6%. Georgia: down 58.2%. Maryland: down 55.1%. New Jersey: down 54.5%. Florida: down 51.6%. Connecticut: down 51%. Louisiana: down 49.3%.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

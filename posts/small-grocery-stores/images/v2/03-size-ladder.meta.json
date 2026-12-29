@@ -1,0 +1,11 @@
+{
+  "title": "The fall sorts by store size",
+  "caption": "Percent change in new SNAP sign-ups per year, 2012–13 average to 2018–19 average.",
+  "source": "USDA, SNAP retailer historical data",
+  "source_ids": [],
+  "alt": "Table of the change in new SNAP sign-ups per year, from the 2012-13 average to the 2018-19 average, by USDA store type. Small grocery: down 58%. Convenience: down 42%. Combination grocery/other: down 38%. Medium grocery: down 9%. Supermarket: down 6%. Large grocery: up 8%.",
+  "width": "column",
+  "data_through": "2019-12-31",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SNAP_Locations/blob/main/DATASETS.md"
+}

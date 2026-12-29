@@ -180,6 +180,8 @@ def active_count(con, year, where):
           AND ({where})""").fetchone()[0])
 
 
+# NOTE, December 29, 2026: these county sums read hidden counts as zero after 2016, so the changes
+# to 2023 come out too low. Use the national files. See "County Business Patterns" in DATASETS.md.
 def cbp_year(year):
     yy = f"{year % 100:02d}"
     url = f"https://www2.census.gov/programs-surveys/cbp/datasets/{year}/cbp{yy}co.zip"
