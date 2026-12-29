@@ -4,7 +4,8 @@ subtitle: The convenience store looks like the format that beat the odds — mor
 slug: convenience-stores
 prismic_id: aodzQRIAACsAy0d2
 date: 2026-08-21
-updated: 2026-08-21
+updated: 2026-12-29
+updated_time: 10:28:00-05:00
 hero: images/v2/convenience-stores-hero-1680x1080.png
 hero_alt: White cover with a map of the lower 48 states. Blue dots mark SNAP-authorized convenience stores in 2025 that belong to chains that sell fuel, thickest in the East, the Midwest, Texas and Florida. Gray dots mark all other convenience stores. Text on the left reads: Data story. The fuel advantage. Convenience store chains that sell fuel.
 meta_title: Convenience stores and the advantage hiding in plain sight
@@ -19,6 +20,8 @@ dividers: false
 ---
 
 # Convenience stores and the advantage hiding in plain sight
+
+*Correction, December 29, 2026: This post first gave three wrong Census Bureau figures for 2012 to 2023. Convenience stores rose 7.8%, not 6.4%. Those with under ten staff rose 2.9%. We had said they fell 4.6%. Those with under five staff rose 14.1%, not 9.7%. We had added up county files in which some small counts are hidden. We now use the Census Bureau's national totals.*
 
 *SNAP-authorized retailers, 2006–2025. EIA weekly gasoline prices. Retail fuel margins from Murphy USA and Casey's 10-K filings. 346,974 convenience stores in the file.*
 
@@ -92,7 +95,7 @@ The difference only shows up when you stop counting stores and start asking whet
 
 Take every store authorized between 2008 and 2012 and ask how many are still authorized thirteen years later. For chains that sell fuel it is **78.7%** — the same rate as dollar stores, which is the benchmark from yesterday. For single-owner stores it is **14.2%**.
 
-It would be easy to read that as a wave of closures. It is not, and the check matters. The Census Bureau counts business locations whether or not they take EBT. Between 2012 and 2023 convenience establishments **rose +6.4%**. The under-ten-staff slice — the cut we used for grocers — slipped 4.6%, while the very smallest stores, under five staff, **rose +9.7%**.
+It would be easy to read that as a wave of closures. It is not, and the check matters. The Census Bureau counts business locations whether or not they take EBT. Between 2012 and 2023 convenience establishments **rose +7.8%**. The under-ten-staff slice — the cut we used for grocers — rose 2.9%, and the very smallest stores, under five staff, **rose +14.1%**.
 
 So the corner store is not disappearing. What is more likely happening is that the *specific business or owner* in the building keeps changing. A store is sold, renamed, re-registered, and a new record appears. The storefront stays. The owner turns over.
 
