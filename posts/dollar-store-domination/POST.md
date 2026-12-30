@@ -13,8 +13,8 @@ keywords: dollar stores, Dollar General, Dollar Tree, SNAP retailers, food acces
 schema_type: article
 keep_schema: true
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 ---
 
@@ -39,6 +39,8 @@ Yesterday's piece ended on a question. Small grocery is a small format that coul
 
 ## They grew rapidly
 
+::: spacer 5px
+
 Dollar stores went from 9,181 SNAP-authorized stores in 2006 to 37,361 in 2025. That is a **+307%** change, while no grocery format managed even a tenth of that. One caution before reading it as store growth: at the start of the window not every dollar store took SNAP, so part of the early climb is existing stores joining the program rather than new stores opening. The Limits section at the end sizes that gap.
 
 #### Dollar stores passed every grocery format
@@ -52,6 +54,8 @@ They are now the second most common kind of SNAP retailer in the country, behind
 
 ## They kept their authorizations
 
+::: spacer 5px
+
 But dollar stores didn't just have growth — they had growth and longevity. Take every retailer that joined SNAP between 2008 and 2012, and ask how many are still in the program at the end of 2025. No other format touches the dollar store.
 
 #### Dollar stores stayed. Small grocers did not.
@@ -64,6 +68,8 @@ But dollar stores didn't just have growth — they had growth and longevity. Tak
 ::: spacer 20px
 
 ## The growth in dollar store concentration
+
+::: spacer 5px
 
 You have likely heard the saying that there are three things that matter in real estate: location, location, and location. Location matters just as much in data analysis — a national total says little about anyone's lived experience.
 
@@ -100,6 +106,8 @@ Texas leans hardest toward arrival: 173 of its new ZIP codes never had an author
 
 ## What it adds up to
 
+::: spacer 5px
+
 Dollar stores "have their cake and eat it too."
 
 They are **small where small wins**: a box that has a better chance of being profitable in a town of a few thousand people, where a supermarket cannot. And they are **big where big wins**: a chain that works out how to clear USDA's stocking bar once, then spreads the cost of doing it across twenty thousand stores.
@@ -115,6 +123,8 @@ Which is where we go next: the country's **117,055 convenience stores**, the sin
 ::: divider
 
 ## Limits
+
+::: spacer 5px
 
 Nothing here measures floor space, sales, or what is on the shelves. A dollar store and a supermarket each count as one record.
 

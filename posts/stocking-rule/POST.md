@@ -13,8 +13,8 @@ keywords: SNAP stocking standards, SNAP retailers, food access, convenience stor
 schema_type: article
 keep_schema: true
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 ---
 
@@ -45,6 +45,8 @@ It is a risk, not a certainty. It's like Y2K. Maybe the rule lands and nothin
 
 ## **Stocking rule — background**
 
+::: spacer 5px
+
 The rule that lands in November was written twelve years ago, and the story of why it took twelve years is most of the reason to pay attention to it.
 
 Congress raised the bar itself. Section 4002 of the **[Agricultural Act of 2014](https://www.govinfo.gov/app/details/PLAW-113publ79)**, signed February 7, 2014, rewrote the definition of a retail food store so that a store had to offer "a variety of at least 7 foods" in each of the four staple categories (dairy, fruits or vegetables, grains, and protein), "including perishable foods in at least 3 of the categories." Before that the statute named no number at all; the floor of three varieties was USDA's own regulation, not an act of Congress.
@@ -64,6 +66,8 @@ So the thing arriving in November is not really a new stocking standard. It is 
 ::: spacer 20px
 
 ## **What's a food?**
+
+::: spacer 5px
 
 We are **67 days** from implementation day. You would think that after twelve years between the statute and its arrival, the details would be settled.
 
@@ -86,6 +90,8 @@ So roughly 117,000 convenience stores are 67 days from a compliance review agai
 ::: spacer 20px
 
 ## **Model the risk**
+
+::: spacer 5px
 
 Clear as mud, right? Look how many words it took us to answer a simple question — what's a food? And on the parts a small store actually has to get right, we still have no answer. As such, we figured it would be appropriate to just go ahead and model out the worst case scenario.
 
@@ -114,6 +120,8 @@ This is the point of this modeling exercise — it shows us that even if we do
 ::: spacer 20px
 
 ## **Accountability is patriotism?**
+
+::: spacer 5px
 
 No matter how much territory we cover, we keep coming back to one thing that is sorely missing — accountability.
 

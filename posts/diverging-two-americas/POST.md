@@ -13,8 +13,8 @@ keywords: food deserts, rural food access, grocery store closures, dollar stores
 schema_type: article
 keep_schema: true
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 ---
 
@@ -60,6 +60,8 @@ Look at what that does to the mix. In 2006 convenience and grocery were essenti
 
 ## **USDA's assumptions don't hold up against reality**
 
+::: spacer 5px
+
 It's worth pausing on the stark contrast between what these places had in 2006 and what they have now. To make it hit home, here is the mix in two pictures.
 
 #### Grocery and pharmacy fell from half to under a third
@@ -81,6 +83,8 @@ Eight ZIP codes in this group had all four formats in 2006 and have neither a gr
 
 ## **Don't blame the dollar stores**
 
+::: spacer 5px
+
 Before we move on, we wanted to check one thing. Did the surge in dollar stores and convenience stores push the grocers out? Or did these formats come to the rescue, filling a void that was already forming?
 
 The answer is that we cannot blame the dollar stores for the demise of the grocers. Nationally, **2,387 ZIP codes** had a grocery store in 2006 and have none today. **42% of them never had a dollar store at all** — 997 places that lost their grocery with nothing of the sort in town to blame.
@@ -92,6 +96,8 @@ If anything, it very much appears access to food in these places could have bee
 ::: spacer 20px
 
 ## **What these places actually have in common**
+
+::: spacer 5px
 
 So if the dollar store did not do it, what did? The distinguishing feature of these places is not what arrived. It is how small they are.
 
@@ -114,6 +120,8 @@ Now the grocery stores, where it is not a shift but a chasm. Of the ZIP codes�
 ::: spacer 20px
 
 ## **Stitching together our fractured country**
+
+::: spacer 5px
 
 This series started with the goal of understanding the change in authorized SNAP retail locations over the past two decades. Over seven days it has morphed into something larger — a study of the widening chasm between two Americas.
 

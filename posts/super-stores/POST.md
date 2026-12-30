@@ -13,8 +13,8 @@ keywords: rural food access, food deserts, rural-urban continuum codes, super st
 schema_type: article
 keep_schema: true
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 ---
 
@@ -37,6 +37,8 @@ Most of you reading this can probably relate. But not everyone. If you are one
 
 ## **The two grocery Americas**
 
+::: spacer 5px
+
 How do we know that? The data, of course. The chart below shows the change in the two largest store formats — super stores and supermarkets — in metropolitan counties against non-metropolitan counties, indexed to 100 in 2006.
 
 #### Metro America gained big stores. Nonmetro America lost them.
@@ -57,6 +59,8 @@ The more we analyze and write, the more we see common threads emerging across t
 
 ## **What grows where the big stores don't**
 
+::: spacer 5px
+
 And so, what store formats are growing in nonmetro counties? You guessed it: dollar stores and convenience stores.
 
 The chart below needs one piece of setup. USDA's Rural-Urban Continuum Codes sort every county in America onto a nine-rung ladder: code 1 is a county in a metro area of a million people or more, codes 2 and 3 are smaller metros, and codes 4 through 9 step down through ever smaller and more remote nonmetro counties, ending at code 9 — fully rural counties not adjacent to any metro area. The chart walks that ladder top to bottom, one row per rung, and marks each format's twenty-year growth on every one. The dollar store is the only format whose growth was indifferent to the size of the county — the smallest counties grew at nearly the same pace as the largest ones.
@@ -71,6 +75,8 @@ Every other format fades as you read down the ladder. Convenience stores grew 
 You are free to have your own views on these different store formats. But the data can help us remove our views from our own lived experience and try to form them from how others live. What if I lived in a small county, getting smaller by the day as its labor force shrank through aging, a declining birth rate, and out-migration to the larger metro areas for better work? Maybe I had one grocery store years ago. Maybe now it's gone. Maybe I can't get everything I would like to eat at the local dollar store and convenience store. But any calories are better than no calories. And so, I am grateful. The alternative is a long drive, spending gas money I may not have — especially now, thanks to our [self-inflicted fuel crisis](https://www.data4thepeople.com/p/running-out-of-diesel).
 
 ## **The questions this leaves**
+
+::: spacer 5px
 
 Where does this gravitational pull lead? Is it really a good strategy to let so much American land become uninhabitable over time as it loses its workers and the stores that rely on them to make their economics work? Should we really expect so many Americans to live off what they can buy at a dollar store? What right do any of us who don't have to live this way have to criticize the physical and mental health of those who do? And how can we ever expect the cost of health care to decline — Medicaid and all the rest — if we can't provide people with access to the healthy foods that [USDA's economists blindly assume they can buy](https://www.data4thepeople.com/p/accountability-is-patriotism)?
 

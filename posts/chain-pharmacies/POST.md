@@ -13,8 +13,8 @@ keywords: chain pharmacies, pharmacy closures, pharmacy benefit managers, drug w
 schema_type: article
 keep_schema: true
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 ---
 
@@ -52,6 +52,8 @@ What gives? Why did the pharmacy chain format collapse this decade, while its 
 
 ## **The business behind the counter**
 
+::: spacer 5px
+
 The answer has to do with what was happening behind the pharmacy counter. A pharmacy dispenses prescriptions. But unlike a dollar store, which sets its own prices on its groceries and tchotchkes, a pharmacy does not set the price of its prescriptions. That is done, effectively, by the pharmacy benefit managers — the ginormous middlemen that adjudicate every pharmacy claim. When a pharmacy rings up your prescription, the PBM's price comes back and tells them how much they will be reimbursed for it. They have essentially no control over this. They just take the price they get.
 
 Years ago these prices weren't that bad, and pharmacies could make money at the prices they were assigned. But over time the PBMs squeezed and squeezed reimbursement, pressuring pharmacy profit. I spent years analyzing this at [46brooklyn Research](https://www.46brooklyn.com/) and [3 Axis Advisors](https://www.3axisadvisors.com/) — if you really want to head down a rabbit hole, head over there and read all about it. Small community pharmacies really started feeling the pain of reimbursement pressure in the 2016 to 2018 time frame. It apparently took a few more years for that pressure to make it to the much larger chains, and a few years after that for it to kill one large chain off altogether.
@@ -68,6 +70,8 @@ In short, pharmacies are the polar opposite of the fuel-forward convenience sto
 
 ## **The fall of the Big 3**
 
+::: spacer 5px
+
 If we look at the chains, three dominate the rest by store count: Walgreens, CVS and Rite Aid. The table below shows the counts at which they peaked, the year they got there, and where they stood at the end of 2025. All three are down. One is now gone. And the one that has relatively outperformed — CVS — is the only one of the three that owns its own PBM. Likely not a coincidence.
 
 #### Peak and current count, chain by chain
@@ -82,6 +86,8 @@ Walgreens and CVS are the slower version of the same story. Walgreens approved 
 ::: spacer 20px
 
 ## **1,068 ZIP codes lost their last chain pharmacy**
+
+::: spacer 5px
 
 But the losses are not spread evenly. They track Rite Aid's footprint.
 
@@ -99,6 +105,8 @@ That is the part that matters for people. In many communities, losing a pharma
 ::: spacer 20px
 
 ## **What it adds up to**
+
+::: spacer 5px
 
 Let's not mince words — the chain pharmacy trend is bad. But what is more interesting is the reason why it's so bad, as it gets to the rotten core of our nation's problems with all health care. And when we dig further, we once again see this tale of two Americas. We have learned that as time passes, people who live in rural areas have fewer places to buy food. The stores they do have carry a limited inventory — enough to make ends meet but not enough to meet their nutritional needs. Without proper nutrition, it follows that rural America could be more likely to get sick. And today we have learned that they are more likely to have lost the pharmacy they are more likely to need.
 

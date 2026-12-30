@@ -14,8 +14,8 @@ keywords: convenience stores, gas stations, fuel margins, SNAP retailers, Wawa, 
 schema_type: article
 keep_schema: true
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 ---
 
@@ -42,6 +42,8 @@ They did not. But the reason has less to do with ownership, and more to do wit
 
 ## **One store format masks different growth trends**
 
+::: spacer 5px
+
 The convenience store format is enormous. There are 117,055 stores authorized to accept SNAP benefits today, far surpassing any other store format. That makes sense: it is not uncommon to see a gas station at every major intersection.
 
 But we cannot analyze the convenience store format as one thing, because within it live very different kinds of stores, and they grew at very different rates. There are chains that sell fuel — Wawa, Sheetz, Casey's, QuikTrip and the like — which surged **258%** between 2006 and 2025. There are chains that are not built around fuel — 7-Eleven, above all — which grew 163%. And there are single-owner stores, which make up most of the category and grew 60%.
@@ -58,6 +60,8 @@ The fuel chains went from 9.8% of the category to 18.3%.
 ::: spacer 20px
 
 ## **The fuel advantage**
+
+::: spacer 5px
 
 There is something else you need to know about this format, and it has nothing to do with what is on the shelves. After 2020, selling fuel became far more profitable.
 
@@ -82,6 +86,8 @@ So, **post-COVID fuel margins are the advantage we have been teasing throughout
 
 ## **The format thrives, but are all owners realizing the benefit?**
 
+::: spacer 5px
+
 Everything so far has been about the chains. What about the much larger group of single-owner stores?
 
 On the surface they look fine. They added about 28,735 authorizations over the same nineteen years, growth of 60%. Slower than the chains, but a category adding that many stores is not a category in trouble.
@@ -104,6 +110,8 @@ So the corner store is not disappearing. What is more likely happening is that 
 ::: spacer 20px
 
 ## **What it adds up to**
+
+::: spacer 5px
 
 Drilling into this format does not give a new answer. It reinforces the same takeaway.
 
