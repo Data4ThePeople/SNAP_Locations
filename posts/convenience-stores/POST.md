@@ -21,7 +21,7 @@ dividers: false
 
 # Convenience stores and the advantage hiding in plain sight
 
-*Correction, December 29, 2026: This post first gave three wrong Census Bureau figures for 2012 to 2023. Convenience stores rose 7.8%, not 6.4%. Those with under ten staff rose 2.9%. We had said they fell 4.6%. Those with under five staff rose 14.1%, not 9.7%. We had added up county files in which some small counts are hidden. We now use the Census Bureau's national totals.*
+*Correction, December 29, 2026: After running this analysis through our new agentic AI process and auditing it, we found a counting error that made three numbers wrong. From 2012 to 2023, the number of convenience stores rose 7.8%, not 6.4%. Stores with fewer than ten workers rose 2.9%. We had said they fell 4.6%. Stores with fewer than five workers rose 14.1%, not 9.7%. The Census Bureau hides some small counts at the county level, and our totals left those stores out. We now use the Census Bureau's national totals.*
 
 *SNAP-authorized retailers, 2006–2025. EIA weekly gasoline prices. Retail fuel margins from Murphy USA and Casey's 10-K filings. 346,974 convenience stores in the file.*
 
